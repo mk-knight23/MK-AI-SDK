@@ -1,3 +1,5 @@
+![AI-SDK-ANTHROPIC — project banner](assets/banner.svg)
+
 # AI-SDK-ANTHROPIC
 
 Claude-centered secure agent runtime with policy-first design.
