@@ -1,3 +1,5 @@
+![repo-evolution-pipeline — project banner](assets/banner.svg)
+
 # Repo Evolution Pipeline
 
 AI-powered multi-agent system that transforms GitHub repositories into mobile-ready implementations with verification, quality gates, diagnostics, and optional GitLab publishing.
