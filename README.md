@@ -1,3 +1,5 @@
+![AI-ASSISTANT-CURSOR — project banner](assets/banner.svg)
+
 # 🔮 AI-ASSISTANT-CURSOR
 
 ![Cursor](https://img.shields.io/badge/Cursor-Anysphere-8B5CF6?style=for-the-badge&logo=cursor)
