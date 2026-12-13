@@ -1,3 +1,5 @@
+![mk-ai-command-center — project banner](assets/banner.svg)
+
 # MK AI Command Center
 
 **A self-hosted, 24/7 AI agent orchestration platform — durable jobs, multi-LLM routing, approvals, and a Telegram control plane.**
