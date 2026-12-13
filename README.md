@@ -1,3 +1,5 @@
+![AI-SDK-LANGCHAIN — project banner](assets/banner.svg)
+
 # AI-SDK-LANGCHAIN
 
 Orchestration-focused chain composition for enterprise workflows.
