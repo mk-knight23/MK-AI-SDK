@@ -1,0 +1,413 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>COPILOT | Kazi Musharraf</title>
+  <meta name="description"
+    content="AI-ASSISTANT-GITHUB-COPILOT: Enterprise AI orchestration & security auditing. Developed by Kazi Musharraf.">
+
+  <!-- UI UX Pro Max: Spring Lime Standard CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&family=Inter:wght@300;400;500;600&family=JetBrains+Mono&display=swap"
+    rel="stylesheet">
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+            heading: ['Outfit', 'sans-serif'],
+            mono: ['JetBrains Mono', 'monospace'],
+          },
+          colors: {
+            lime: {
+              primary: '#84CC16',
+              secondary: '#BEF264',
+              light: '#F7FEE7',
+              deep: '#1A2E05',
+              bg: '#FFFFFF',
+            }
+          }
+        }
+      }
+    }
+  </script>
+
+  <style>
+    body {
+      background-color: #FFFFFF;
+      color: #1A2E05;
+      overflow-x: hidden;
+    }
+
+    .glass-lime {
+      background: rgba(255, 255, 255, 0.7);
+      backdrop-filter: blur(20px);
+      -webkit-backdrop-filter: blur(20px);
+      border: 1px solid rgba(132, 204, 22, 0.1);
+      box-shadow: 0 10px 30px rgba(132, 204, 22, 0.05);
+    }
+
+    .lime-gradient {
+      background: linear-gradient(135deg, #84CC16 0%, #BEF264 100%);
+    }
+
+    .grid-pattern {
+      background-size: 40px 40px;
+      background-image:
+        linear-gradient(to right, rgba(132, 204, 22, 0.05) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(132, 204, 22, 0.05) 1px, transparent 1px);
+    }
+
+    .bento-item {
+      transition: all 400ms cubic-bezier(0.175, 0.885, 0.32, 1.275);
+    }
+
+    .bento-item:hover {
+      transform: scale(1.02);
+      box-shadow: 0 25px 60px rgba(132, 204, 22, 0.1);
+    }
+
+    ::-webkit-scrollbar {
+      width: 6px;
+    }
+
+    ::-webkit-scrollbar-track {
+      background: #FFFFFF;
+    }
+
+    ::-webkit-scrollbar-thumb {
+      background: #84CC16;
+      border-radius: 10px;
+    }
+  </style>
+</head>
+
+<body class="font-sans selection:bg-lime-primary selection:text-white">
+
+  <div class="fixed inset-0 grid-pattern -z-10"></div>
+
+  <!-- ─── NAV ─── -->
+  <nav
+    class="fixed top-6 left-1/2 -translate-x-1/2 w-[90%] max-w-7xl z-50 glass-lime rounded-2xl px-10 py-5 flex items-center justify-between border-b-2 border-lime-primary/20">
+    <div class="flex items-center gap-4">
+      <div class="w-10 h-10 rounded-xl lime-gradient flex items-center justify-center shadow-lg shadow-lime-200">
+        <i data-lucide="github" class="text-white w-6 h-6"></i>
+      </div>
+      <span class="font-heading font-black text-2xl tracking-tighter text-lime-deep uppercase">Copilot</span>
+    </div>
+
+    <div class="hidden md:flex items-center gap-12 text-[10px] font-black uppercase tracking-[0.4em] text-lime-deep/40">
+      <a href="#audit" class="hover:text-lime-primary transition-all">Audit</a>
+      <a href="#mastery" class="hover:text-lime-primary transition-all">Mastery</a>
+      <a href="#setup" class="hover:text-lime-primary transition-all">Integration</a>
+    </div>
+
+    <div class="flex items-center gap-6">
+      <div class="hidden sm:block text-right leading-none">
+        <p class="text-[8px] font-mono text-lime-deep/30 uppercase tracking-[0.2em] mb-1">Architect</p>
+        <p class="text-xs font-heading font-black text-lime-deep uppercase tracking-tighter">Kazi Musharraf</p>
+      </div>
+      <a href="https://github.com/mk-knight23/AI-ASSISTANT-GITHUB-COPILOT" target="_blank"
+        class="w-11 h-11 glass-lime rounded-xl flex items-center justify-center hover:bg-lime-50 transition-all">
+        <i data-lucide="external-link" class="w-5 h-5 text-lime-deep"></i>
+      </a>
+    </div>
+  </nav>
+
+  <!-- ─── HERO ─── -->
+  <section class="pt-64 pb-32 px-6">
+    <div class="max-w-6xl mx-auto flex flex-col items-center text-center">
+      <div
+        class="bg-lime-100 text-lime-700 px-5 py-2 rounded-full font-bold text-[10px] uppercase tracking-[0.4em] mb-12 border border-lime-200 shadow-sm">
+        Enterprise Standard | 2026 Edition
+      </div>
+
+      <h1
+        class="text-6xl md:text-[8rem] font-heading font-black text-lime-deep leading-[0.85] tracking-tighter uppercase mb-12">
+        Audited <br> <span
+          class="italic text-transparent bg-clip-text bg-gradient-to-r from-lime-500 to-emerald-600">Precision.</span>
+      </h1>
+
+      <p class="max-w-3xl text-xl md:text-2xl text-lime-deep/40 font-light leading-relaxed mb-20 italic">
+        The ultimate enterprise orchestration layer for high-visibility engineering. Securely developed and audited by
+        <span class="text-lime-deep font-bold border-b-4 border-lime-primary">Kazi Musharraf</span>.
+      </p>
+
+      <div class="flex flex-wrap items-center justify-center gap-10 mb-32">
+        <a href="#setup" class="bg-indigo-600 text-white px-14 py-7 rounded-full font-black text-2xl hover:scale-105 transition-all shadow-[0_20px_60px_rgba(79,70,229,0.3)] uppercase italic">
+          Initialize Hub
+        </a>
+        <a href="#workspace" class="text-slate-900 font-black text-xl flex items-center gap-4 group italic px-6">
+          Access Workspace <i data-lucide="arrow-right" class="w-8 h-8 group-hover:translate-x-2 transition-transform"></i>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── COPILOT WORKSPACE: TASK-CENTRIC (NEW) ─── -->
+  <section id="workspace" class="py-32 px-6 bg-slate-50/50">
+    <div class="max-w-7xl mx-auto">
+      <div class="flex flex-col md:flex-row justify-between items-end mb-24 gap-12 text-left">
+        <div class="max-w-2xl">
+          <h2 class="text-5xl md:text-7xl font-heading font-black text-slate-900 mb-8 tracking-tighter uppercase italic leading-none">
+            Copilot <br> <span class="text-indigo-600">Workspace.</span>
+          </h2>
+          <p class="text-xl text-slate-400 font-light leading-relaxed italic">
+            Announced April 29, 2024, Copilot Workspace revolutionizes development by moving from "Edit-First" to "Plan-First". An agentic environment that understands issues as actionable missions.
+          </p>
+        </div>
+        <div class="flex gap-4">
+          <div class="px-8 py-5 glass-mural rounded-3xl border border-indigo-100">
+            <p class="text-[10px] font-mono font-black text-indigo-600 uppercase tracking-widest mb-2">Workflow Mode</p>
+            <p class="text-2xl font-heading font-black text-slate-900">Task-Centric</p>
+          </div>
+          <div class="px-8 py-5 glass-mural rounded-3xl border border-indigo-100">
+            <p class="text-[10px] font-mono font-black text-indigo-600 uppercase tracking-widest mb-2">Audit Latency</p>
+            <p class="text-2xl font-heading font-black text-slate-900">&lt; 150ms</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-10">
+        <!-- Spec 1 -->
+        <div class="glass-mural p-12 rounded-[3.5rem] hover:shadow-2xl transition-all group">
+          <div class="w-14 h-14 bg-indigo-50 rounded-2xl flex items-center justify-center mb-8 text-indigo-600 group-hover:bg-indigo-600 group-hover:text-white transition-all">
+            <i data-lucide="clipboard-list" class="w-7 h-7"></i>
+          </div>
+          <h4 class="text-2xl font-heading font-black text-slate-900 mb-4 uppercase italic tracking-tighter">Spec-Driven Coding</h4>
+          <p class="text-sm text-slate-400 font-light leading-relaxed italic">The agent analyzes your issue, writes a human-readable technical spec, and asks for verification before a single line of code is written.</p>
+        </div>
+        <!-- Spec 2 -->
+        <div class="glass-mural p-12 rounded-[3.5rem] hover:shadow-2xl transition-all group">
+          <div class="w-14 h-14 bg-indigo-50 rounded-2xl flex items-center justify-center mb-8 text-indigo-600 group-hover:bg-indigo-600 group-hover:text-white transition-all">
+            <i data-lucide="webhook" class="w-7 h-7"></i>
+          </div>
+          <h4 class="text-2xl font-heading font-black text-slate-900 mb-4 uppercase italic tracking-tighter">Copilot Extensions</h4>
+          <h5 class="text-[9px] font-mono font-black text-indigo-400 uppercase tracking-widest mb-4">Marketplace GA</h5>
+          <p class="text-sm text-slate-400 font-light leading-relaxed italic">Integrate 3rd party agents like Docker, Sentry, and Stripe directly into your Copilot Chat thread.</p>
+        </div>
+        <!-- Spec 3 -->
+        <div class="glass-mural p-12 rounded-[3.5rem] hover:shadow-2xl transition-all group">
+          <div class="w-14 h-14 bg-indigo-50 rounded-2xl flex items-center justify-center mb-8 text-indigo-600 group-hover:bg-indigo-600 group-hover:text-white transition-all">
+            <i data-lucide="shield-check" class="w-7 h-7"></i>
+          </div>
+          <h4 class="text-2xl font-heading font-black text-slate-900 mb-4 uppercase italic tracking-tighter">Enterprise Audit</h4>
+          <p class="text-sm text-slate-400 font-light leading-relaxed italic">Automatic vulnerability patching and pattern-matching across billions of lines of verified enterprise code.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── SECURITY ARCHITECTURE (Expanded) ─── -->
+  <section id="security" class="py-32 px-6">
+    <div class="max-w-6xl mx-auto border-t border-slate-100 pt-32">
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-32 items-center">
+        <div>
+          <div class="text-[10px] font-mono font-black text-indigo-600 uppercase tracking-[0.5em] mb-10">Security Operations</div>
+          <h3 class="text-6xl font-heading font-black text-slate-900 mb-12 tracking-tighter uppercase italic leading-none">
+            Scale-Safe <br> <span class="text-indigo-600">DevOps.</span>
+          </h3>
+          <p class="text-xl text-slate-400 font-light leading-relaxed mb-16 italic">
+            Copilot for Enterprise introduces **Global Vulnerability Scanning**. The agent doesn't just suggest code; it audits it against 60M+ public datasets to ensure zero-day threats are mitigated before they reach production.
+          </p>
+          <ul class="space-y-8">
+            <li class="flex items-center gap-6 group">
+              <i data-lucide="lock" class="text-indigo-600 w-6 h-6 group-hover:scale-110 transition-transform"></i>
+              <span class="text-sm font-black text-slate-900 uppercase italic tracking-tighter">Isolated Identity & Data Training</span>
+            </li>
+            <li class="flex items-center gap-6 group">
+              <i data-lucide="activity" class="text-indigo-600 w-6 h-6 group-hover:rotate-12 transition-transform"></i>
+              <span class="text-sm font-black text-slate-900 uppercase italic tracking-tighter">Real-time Anomaly Detection</span>
+            </li>
+          </ul>
+        </div>
+        
+        <div class="relative">
+          <div class="absolute -inset-10 bg-indigo-600/5 rounded-full blur-3xl"></div>
+          <div class="relative glass-mural p-12 rounded-[5rem] border border-indigo-100/20">
+            <div class="font-mono text-sm space-y-6">
+              <div class="flex items-center justify-between border-b border-indigo-50 pb-4">
+                <span class="text-indigo-600 font-black uppercase text-[10px]">Copilot Audit v4.16</span>
+                <span class="text-slate-300 text-[8px]">2026-04-16</span>
+              </div>
+              <div class="space-y-4">
+                <div class="flex gap-4">
+                  <span class="text-slate-300 shrink-0">[14:20:31]</span>
+                  <p class="text-slate-800 italic">"Analyzing PR #492: Potential SQL injection detected in legacy-connector.js."</p>
+                </div>
+                <div class="pl-8 border-l-2 border-red-400 py-2">
+                  <p class="text-xs text-red-600 font-black uppercase tracking-widest mb-2">Vulnerability Found</p>
+                  <p class="text-[10px] text-slate-400 italic">CVE-2025-492: Improper sanitization of user input.</p>
+                </div>
+                <div class="flex gap-4 text-green-600">
+                  <span class="shrink-0">></span>
+                  <p class="text-xs italic font-black uppercase tracking-tighter">Autofix applied: Prepared statements implemented via Copilot Patch engine.</p>
+                </div>
+              </div>
+              <div class="pt-6 border-t border-indigo-50 flex items-center justify-between">
+                <span class="text-[10px] uppercase font-black tracking-widest text-slate-300 italic">Architect: Kazi Musharraf</span>
+                <span class="px-4 py-1 bg-green-100 text-green-700 rounded-full text-[8px] font-black uppercase tracking-widest italic">Secure Pass</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── BENTO AUDIT ─── -->
+  <section id="audit" class="py-32 px-6">
+    <div class="max-w-7xl mx-auto">
+      <div class="grid grid-cols-1 md:grid-cols-4 grid-rows-2 gap-6 h-auto md:h-[700px]">
+
+        <!-- Large Card -->
+        <div
+          class="md:col-span-2 md:row-span-2 glass-lime p-12 rounded-[3.5rem] flex flex-col justify-between border border-lime-100 bento-item">
+          <div>
+            <div
+              class="w-16 h-16 rounded-3xl bg-lime-50 flex items-center justify-center mb-10 text-lime-primary shadow-inner">
+              <i data-lucide="shield-check" class="w-8 h-8"></i>
+            </div>
+            <h4 class="text-4xl font-heading font-black text-lime-deep mb-6 uppercase italic">BugBot Dashboard</h4>
+            <p class="text-lg text-lime-deep/40 font-light leading-relaxed italic mb-8">Continuous PR auditing and
+              security scanning. Every commit is cross-referenced against 60M successful deployments.</p>
+          </div>
+          <div class="space-y-4">
+            <div class="w-full h-2 bg-lime-50 rounded-full overflow-hidden">
+              <div class="w-4/5 h-full bg-lime-primary"></div>
+            </div>
+            <div class="flex justify-between text-[10px] font-black uppercase text-lime-primary tracking-widest">
+              <span>Security Score: 98%</span>
+              <span>Audited</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Medium Card -->
+        <div
+          class="md:col-span-2 glass-lime p-12 rounded-[3.5rem] bento-item border border-lime-100 flex items-center gap-10">
+          <div class="w-20 h-20 rounded-full lime-gradient flex items-center justify-center text-white shrink-0">
+            <i data-lucide="terminal" class="w-10 h-10"></i>
+          </div>
+          <div>
+            <h4 class="text-2xl font-heading font-black text-lime-deep mb-2 uppercase italic">CLI Mastery</h4>
+            <p class="text-sm text-lime-deep/40 italic">Global search, refactor, and documentation via the unified
+              terminal interface.</p>
+          </div>
+        </div>
+
+        <!-- Small Card 1 -->
+        <div
+          class="glass-lime p-10 rounded-[3.5rem] bento-item border border-lime-100 flex flex-col items-center text-center justify-center">
+          <i data-lucide="layers" class="text-lime-primary w-10 h-10 mb-6"></i>
+          <span class="text-[10px] font-black uppercase tracking-[0.3em] text-lime-deep">Modular</span>
+        </div>
+
+        <!-- Small Card 2 -->
+        <div
+          class="glass-lime p-10 rounded-[3.5rem] bento-item border border-lime-100 flex flex-col items-center text-center justify-center">
+          <i data-lucide="cpu" class="text-lime-primary w-10 h-10 mb-6"></i>
+          <span class="text-[10px] font-black uppercase tracking-[0.3em] text-lime-deep">Quantum</span>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── SETUP ─── -->
+  <section id="setup" class="py-32 px-6">
+    <div class="max-w-4xl mx-auto text-center">
+      <h3
+        class="text-5xl md:text-[6rem] font-heading font-black text-lime-deep mb-16 tracking-tighter uppercase whitespace-nowrap italic">
+        Ready to <span
+          class="text-lime-primary underline decoration-lime-200 decoration-8 underline-offset-[12px]">Ship?</span></h3>
+
+      <div
+        class="w-full glass-lime p-5 rounded-[2.5rem] mb-12 flex flex-col md:flex-row items-center gap-6 group overflow-hidden border border-lime-200/50">
+        <div class="absolute inset-0 lime-gradient opacity-0 group-hover:opacity-5 transition-all"></div>
+        <div
+          class="flex-1 font-mono text-xl py-6 px-10 text-lime-deep overflow-x-auto whitespace-nowrap scrollbar-hide">
+          npx copilot-mastery@2026 install --enterprise
+        </div>
+        <button
+          class="lime-gradient text-white px-14 py-6 rounded-3xl font-black text-xl shadow-xl transition-all hover:scale-105 active:scale-95 uppercase italic">
+          Initialize
+        </button>
+      </div>
+
+      <div
+        class="flex flex-wrap justify-center gap-10 text-[11px] font-black tracking-[0.4em] text-lime-deep/20 uppercase italic">
+        <div class="flex items-center gap-3"><i data-lucide="check" class="w-4 h-4 text-lime-primary"></i> SOC2
+          Compliant</div>
+        <div class="flex items-center gap-3"><i data-lucide="check" class="w-4 h-4 text-lime-primary"></i> Zero Latency
+        </div>
+        <div class="flex items-center gap-3"><i data-lucide="check" class="w-4 h-4 text-lime-primary"></i> Policy Aware
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── FOOTER ─── -->
+  <footer class="py-24 px-6 border-t border-lime-100 bg-white">
+    <div class="max-w-7xl mx-auto flex flex-col md:flex-row justify-between items-center gap-16">
+      <div class="text-center md:text-left">
+        <div class="flex items-center justify-center md:justify-start gap-4 mb-6">
+          <div class="w-10 h-10 rounded-xl lime-gradient flex items-center justify-center shadow-lg"><i
+              data-lucide="github" class="w-6 h-6 text-white"></i></div>
+          <span class="font-heading font-black text-2xl text-lime-deep uppercase tracking-tighter italic">COPILOT</span>
+        </div>
+        <p class="text-[10px] text-lime-deep/30 font-bold uppercase tracking-[0.6em] mb-4">Enterprise Reliability Hub
+        </p>
+        <p class="text-xs text-lime-deep/40 font-light max-w-xs italic italic">A bright, industrial-grade showcase for
+          GitHub Copilot's agentic future. Crafted for clarity and high-visibility performance.</p>
+      </div>
+
+      <div class="flex flex-col items-center">
+        <div class="flex gap-12 mb-10">
+          <a href="#" class="text-lime-200 hover:text-lime-primary transition-all scale-125"><i data-lucide="twitter"
+              class="w-6 h-6"></i></a>
+          <a href="https://github.com/mk-knight23"
+            class="text-lime-200 hover:text-lime-primary transition-all scale-125"><i data-lucide="github"
+              class="w-6 h-6"></i></a>
+          <a href="#" class="text-lime-200 hover:text-lime-primary transition-all scale-125"><i data-lucide="linkedin"
+              class="w-6 h-6"></i></a>
+        </div>
+        <div class="px-10 py-3 bg-white border border-lime-100 rounded-2xl shadow-sm">
+          <p class="text-[10px] uppercase tracking-[0.8em] font-heading font-black text-lime-deep leading-none">
+            ORCHESTRATED BY <span class="text-lime-primary italic">KAZI MUSHARRAF</span>
+          </p>
+        </div>
+      </div>
+
+      <div class="text-[10px] font-mono text-lime-deep/30 text-center md:text-right">
+        &copy; 2026 ENTERPRISE_COLLECTIVE <br>
+        SYSTEM_ID: LIME_88
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    lucide.createIcons();
+
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('opacity-100', 'translate-y-0');
+        }
+      });
+    }, { threshold: 0.1 });
+
+    document.querySelectorAll('.bento-item, h1, h3, .glass-lime').forEach(el => {
+      el.classList.add('transition-all', 'duration-[1000ms]', 'opacity-0', 'translate-y-12');
+      observer.observe(el);
+    });
+  </script>
+</body>
+
+</html>

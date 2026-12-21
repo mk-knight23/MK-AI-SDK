@@ -1,0 +1,473 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>OpenCode AI Coding Workflow | Kazi Musharraf — AI Engineer</title>
+  <meta name="description" content="Explore Kazi Musharraf's OpenCode AI coding workflow showcase: multi-model developer automation, code refactoring, AI agents and cost-aware execution.">
+
+  <!-- UI UX Pro Max: Minimalist Standard CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <link
+    href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@300;400;500;700&family=Outfit:wght@800;900&family=Inter:wght@300;400;500;600&display=swap"
+    rel="stylesheet">
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            mono: ['JetBrains Mono', 'monospace'],
+            sans: ['Inter', 'sans-serif'],
+            heading: ['Outfit', 'sans-serif'],
+          },
+          colors: {
+            open: {
+              black: '#000000',
+              white: '#FFFFFF',
+              slate: '#64748B',
+              bg: '#F8FAFC',
+              border: '#E2E8F0',
+            }
+          }
+        }
+      }
+    }
+  </script>
+
+  <style>
+    body {
+      background-color: #F8FAFC;
+      color: #0F172A;
+      overflow-x: hidden;
+    }
+
+    .glass-pure {
+      background: rgba(255, 255, 255, 0.9);
+      backdrop-filter: blur(10px);
+      -webkit-backdrop-filter: blur(10px);
+      border: 3px solid #000000;
+      box-shadow: 8px 8px 0px #E2E8F0;
+    }
+
+    .glass-pure:hover {
+      box-shadow: 12px 12px 0px #000000;
+      transform: translate(-4px, -4px);
+    }
+
+    .brutalist-btn {
+      border: 3px solid #000000;
+      box-shadow: 4px 4px 0px #000000;
+      transition: all 100ms;
+    }
+
+    .brutalist-btn:active {
+      box-shadow: 0px 0px 0px #000000;
+      transform: translate(4px, 4px);
+    }
+
+    .grid-bg {
+      background-image: radial-gradient(#CBD5E1 1px, transparent 1px);
+      background-size: 32px 32px;
+    }
+
+    ::-webkit-scrollbar {
+      width: 8px;
+    }
+
+    ::-webkit-scrollbar-track {
+      background: #F8FAFC;
+    }
+
+    ::-webkit-scrollbar-thumb {
+      background: #000000;
+    }
+  </style>
+
+  <!-- Search and social discovery: canonical project page and creator identity -->
+  <link rel="canonical" href="https://ai-opencode-showcase.vercel.app/">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <meta name="author" content="Kazi Musharraf">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="OpenCode AI Coding Workflow | Kazi Musharraf — AI Engineer">
+  <meta property="og:description" content="Explore Kazi Musharraf's OpenCode AI coding workflow showcase: multi-model developer automation, code refactoring, AI agents and cost-aware execution.">
+  <meta property="og:url" content="https://ai-opencode-showcase.vercel.app/">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="OpenCode AI Coding Workflow | Kazi Musharraf — AI Engineer">
+  <meta name="twitter:description" content="Explore Kazi Musharraf's OpenCode AI coding workflow showcase: multi-model developer automation, code refactoring, AI agents and cost-aware execution.">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"OpenCode AI Coding Workflow | Kazi Musharraf — AI Engineer","url":"https://ai-opencode-showcase.vercel.app/","description":"Explore Kazi Musharraf's OpenCode AI coding workflow showcase: multi-model developer automation, code refactoring, AI agents and cost-aware execution.","author":{"@type":"Person","name":"Kazi Musharraf","alternateName":"Musharraf Kazi","url":"https://www.mkazi.live/","sameAs":["https://github.com/mk-knight23"]},"isPartOf":{"@type":"WebSite","name":"Kazi Musharraf Portfolio","url":"https://www.mkazi.live/"}}</script>
+</head>
+
+<body class="font-sans selection:bg-black selection:text-white relative">
+
+  <div class="fixed inset-0 grid-bg -z-10"></div>
+
+  <!-- ─── NAV ─── -->
+  <nav class="fixed top-0 left-0 right-0 z-50 bg-white border-b-4 border-black px-8 py-6">
+    <div class="max-w-7xl mx-auto flex items-center justify-between">
+      <div class="flex items-center gap-4">
+        <div class="w-10 h-10 bg-black flex items-center justify-center text-white font-black text-xl">
+          OP
+        </div>
+        <span class="font-heading font-black text-3xl tracking-tighter uppercase italic">Opencode <span
+            class="text-slate-400 font-light">_FREE</span></span>
+      </div>
+
+      <div class="hidden md:flex items-center gap-12 text-[10px] font-black uppercase tracking-[0.4em] text-black">
+        <a href="#engine" class="hover:underline underline-offset-8">Engine</a>
+        <a href="#providers" class="hover:underline underline-offset-8">Providers</a>
+        <a href="#install" class="hover:underline underline-offset-8">Setup</a>
+      </div>
+
+      <div class="flex items-center gap-6">
+        <div class="hidden sm:block text-right">
+          <p class="text-[8px] font-mono font-black uppercase tracking-[0.2em] leading-none mb-1">Lead Operator</p>
+          <p class="text-sm font-heading font-black uppercase tracking-tighter">Kazi Musharraf</p>
+        </div>
+        <a href="https://github.com/mk-knight23/AI-ASSISTANT-OPENCODE" target="_blank"
+          class="w-11 h-11 border-2 border-black flex items-center justify-center hover:bg-black hover:text-white transition-all">
+          <i data-lucide="terminal" class="w-6 h-6"></i>
+        </a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ─── HERO ─── -->
+  <header class="pt-64 pb-32 px-6">
+    <div class="max-w-6xl mx-auto">
+      <div class="flex flex-col items-start">
+        <div class="border-2 border-black px-4 py-1.5 mb-10 bg-white shadow-[4px_4px_0px_#000]">
+          <span class="text-[10px] font-black text-black uppercase tracking-[0.4em]">Opencore Build: v2026.4</span>
+        </div>
+
+        <h1
+          class="text-7xl md:text-[10rem] font-heading font-black text-black leading-[0.8] tracking-tighter uppercase mb-12 italic">
+          Zero-Cost <br> <span class="text-white bg-black px-4">Machines.</span>
+        </h1>
+
+        <p class="text-xl md:text-3xl text-slate-500 font-light max-w-4xl mb-20 leading-tight italic">
+          Raw, architectural, and efficient. The execution engine for the mechanical developer. Orchestrated by <span
+            class="text-black font-black border-b-4 border-black">Kazi Musharraf</span> for peak performance at zero
+          cost.
+        </p>
+
+        <div class="flex flex-wrap gap-8 items-center">
+          <a href="#install" class="bg-black text-white px-14 py-6 font-black text-xl brutalist-btn uppercase italic">
+            Access Engine
+          </a>
+          <a href="#engine"
+            class="border-4 border-black p-6 font-bold hover:bg-black hover:text-white transition-all uppercase text-sm tracking-widest italic">
+            Explore Hardware.log
+          </a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- ─── ENGINE RADIUS ─── -->
+  <section id="engine" class="py-32 px-6 border-y-4 border-black bg-white">
+    <div class="max-w-7xl mx-auto">
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-24 items-center">
+        <div>
+          <h2 class="text-xs font-black tracking-[0.6em] uppercase text-slate-400 mb-8">Mechanical Surface</h2>
+          <h3 class="text-5xl md:text-7xl font-heading font-black text-black mb-12 leading-[0.9] uppercase italic">The
+            Logical <br> Grunt Engine.</h3>
+
+          <div class="space-y-6">
+            <div class="glass-pure p-8 group">
+              <div class="flex items-center gap-6 mb-4">
+                <i data-lucide="cpu" class="w-10 h-10 group-hover:rotate-12 transition-transform"></i>
+                <h4 class="text-2xl font-heading font-black uppercase italic">High-Speed Parity</h4>
+              </div>
+              <p class="text-slate-500 text-sm font-light italic leading-relaxed">Mechanical execution with 100%
+                adherence to architectural plans. Zero deviation. Zero latency.</p>
+            </div>
+
+            <div class="glass-pure p-8 group">
+              <div class="flex items-center gap-6 mb-4">
+                <i data-lucide="refresh-cw" class="w-10 h-10 group-hover:scale-110 transition-transform"></i>
+                <h4 class="text-2xl font-heading font-black uppercase italic">Model Rotation</h4>
+              </div>
+              <p class="text-slate-500 text-sm font-light italic leading-relaxed">Automatic failover between Nvidia
+                Build, OpenRouter, and Alibaba services.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="lg:w-full">
+          <div class="border-4 border-black bg-slate-900 p-8 font-mono text-sm shadow-[16px_16px_0px_#E2E8F0]">
+            <p
+              class="text-slate-500 mb-6 uppercase tracking-[0.2em] border-b border-slate-800 pb-2 flex justify-between">
+              <span>Opencode_Core.bin</span>
+              <span class="text-emerald-400">STATUS: ON</span>
+            </p>
+            <div class="space-y-3 text-white">
+              <p><span class="text-slate-500">>>></span> opencode init --force</p>
+              <p><span class="text-slate-500">>>></span> Loading: <span
+                  class="text-emerald-400">Nvidia_Build_Driver</span></p>
+              <p><span class="text-slate-500">>>></span> Context Injecting: <span
+                  class="text-amber-400">./ecosystem/rules</span></p>
+              <p><span class="text-slate-500">>>></span> Executing transformation...</p>
+              <div class="pt-6">
+                <div class="w-full h-1 bg-slate-800 rounded-full">
+                  <div class="w-3/4 h-full bg-white"></div>
+                </div>
+              </div>
+              <div class="flex flex-wrap items-center justify-center gap-10 mb-32">
+        <a href="#setup" class="bg-emerald-600 text-white px-14 py-7 rounded-sm font-black text-2xl hover:scale-105 transition-all shadow-[0_20px_60px_rgba(5,150,105,0.3)] uppercase tracking-tighter">
+          Initialize Engine
+        </a>
+        <a href="#benchmarks" class="text-slate-900 font-black text-xl flex items-center gap-4 group px-6">
+          View Benchmarks <i data-lucide="zap" class="w-8 h-8 group-hover:scale-125 transition-transform text-emerald-600"></i>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── NVIDIA NIM & HARDWARE (NEW) ─── -->
+  <section id="hardware" class="py-32 px-6 bg-slate-50/50">
+    <div class="max-w-7xl mx-auto">
+      <div class="flex flex-col md:flex-row justify-between items-end mb-24 gap-12 text-left">
+        <div class="max-w-2xl">
+          <h2 class="text-5xl md:text-7xl font-heading font-black text-slate-900 mb-8 tracking-tighter uppercase leading-none">
+            Hardware <br> <span class="text-emerald-600">Acceleration.</span>
+          </h2>
+          <p class="text-xl text-slate-400 font-light leading-relaxed mb-8">
+            Opencode leverages **NVIDIA NIM** (NVIDIA Inference Microservices) to deliver TensorRT-LLM optimized containers. Run Llama 3.1 and DeepSeek V3 at record-breaking tokens-per-second on local or cloud-native infrastructure.
+          </p>
+        </div>
+        <div class="flex gap-4">
+          <div class="px-8 py-5 border-2 border-emerald-100 rounded-sm bg-white">
+            <p class="text-[10px] font-mono font-black text-emerald-600 uppercase tracking-widest mb-2">Throughput</p>
+            <p class="text-2xl font-heading font-black text-slate-900">450 TK/s</p>
+          </div>
+          <div class="px-8 py-5 border-2 border-emerald-100 rounded-sm bg-white">
+            <p class="text-[10px] font-mono font-black text-emerald-600 uppercase tracking-widest mb-2">Quantization</p>
+            <p class="text-2xl font-heading font-black text-slate-900">FP8 / INT4</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+        <!-- Tech Card 1 -->
+        <div class="bg-white p-10 border border-slate-100 hover:border-emerald-600 transition-all">
+          <div class="w-12 h-12 bg-emerald-50 flex items-center justify-center mb-8 text-emerald-600">
+            <i data-lucide="cpu" class="w-6 h-6"></i>
+          </div>
+          <h4 class="text-xl font-heading font-black text-slate-900 mb-4 uppercase tracking-tighter">TensorRT-LLM</h4>
+          <p class="text-xs text-slate-400 font-light leading-relaxed">Deeply optimized runtime benchmarks for H100/A100 clusters, providing the lowest latency for mechanical agent loops.</p>
+        </div>
+        <!-- Tech Card 2 -->
+        <div class="bg-white p-10 border border-slate-100 hover:border-emerald-600 transition-all">
+          <div class="w-12 h-12 bg-emerald-50 flex items-center justify-center mb-8 text-emerald-600">
+            <i data-lucide="network" class="w-6 h-6"></i>
+          </div>
+          <h4 class="text-xl font-heading font-black text-slate-900 mb-4 uppercase tracking-tighter">OpenRouter Link</h4>
+          <h5 class="text-[9px] font-mono font-black text-emerald-400 uppercase tracking-widest mb-4">Neural Gateway</h5>
+          <p class="text-xs text-slate-400 font-light leading-relaxed">Automatic model fallbacks. If Llama-3-70B hits rate limits, the link instantly reroutes to DeepSeek-V3 with zero downtime.</p>
+        </div>
+        <!-- Tech Card 3 -->
+        <div class="bg-white p-10 border border-slate-100 hover:border-emerald-600 transition-all">
+          <div class="w-12 h-12 bg-emerald-50 flex items-center justify-center mb-8 text-emerald-600">
+            <i data-lucide="binary" class="w-6 h-6"></i>
+          </div>
+          <h4 class="text-xl font-heading font-black text-slate-900 mb-4 uppercase tracking-tighter">Multimodal TUI</h4>
+          <p class="text-xs text-slate-400 font-light leading-relaxed">The TUI interface now supports native PDF and Image parsing, allowing the agent to 'see' design documents while generating the mechanical layer.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── PERFORMANCE TRACE (Expanded) ─── -->
+  <section id="benchmarks" class="py-32 px-6">
+    <div class="max-w-6xl mx-auto border-t-4 border-slate-900 pt-32">
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-32 items-center">
+        <div>
+          <div class="text-[10px] font-mono font-black text-emerald-600 uppercase tracking-[0.5em] mb-10">Neural Optimization</div>
+          <h2 class="text-6xl font-heading font-black text-slate-900 mb-12 tracking-tighter uppercase leading-none">
+            Mechanical <br> <span class="text-emerald-600">Mastery.</span>
+          </h2>
+          <p class="text-xl text-slate-400 font-light leading-relaxed mb-16">
+            Opencode isn't for contemplation; it's for **Execution**. While reasoning hubs plan, Opencode delivers the code at the speed of hardware. Curated and audit-verified by Kazi Musharraf.
+          </p>
+          
+          <div class="space-y-12">
+            <div>
+              <div class="flex justify-between mb-4">
+                <span class="text-[10px] font-black uppercase text-slate-900">Llama 3.1 405B (NIM)</span>
+                <span class="text-[10px] font-mono text-emerald-600">92% Parity</span>
+              </div>
+              <div class="w-full h-1 bg-slate-100 overflow-hidden">
+                <div class="w-[92%] h-full bg-emerald-600"></div>
+              </div>
+            </div>
+            <div>
+              <div class="flex justify-between mb-4">
+                <span class="text-[10px] font-black uppercase text-slate-900">DeepSeek V3 (OpenRouter)</span>
+                <span class="text-[10px] font-mono text-emerald-600">98% Logic</span>
+              </div>
+              <div class="w-full h-1 bg-slate-100 overflow-hidden">
+                <div class="w-[98%] h-full bg-emerald-600"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+        
+        <div class="relative">
+          <div class="absolute -inset-10 bg-emerald-600/5 blur-3xl rounded-full"></div>
+          <div class="relative bg-slate-900 p-12 rounded-sm border-2 border-emerald-600/20 text-white font-mono text-sm">
+            <div class="flex items-center justify-between border-b border-white/10 pb-6 mb-8">
+              <span class="text-emerald-400 text-[10px] uppercase font-bold tracking-widest">NIM Engine Monitor</span>
+              <span class="text-slate-500 text-[8px]">ACTIVE_SESSION: NIM-982</span>
+            </div>
+            <div class="space-y-4">
+              <div class="flex gap-4">
+                <span class="text-emerald-500 shrink-0">$</span>
+                <p class="text-slate-100">nim-exec --model llama-3.1-405b --task bulk-refactor</p>
+              </div>
+              <div class="text-slate-400 text-xs">
+                [INFO] Initializing TensorRT-LLM container... <br>
+                [INFO] Quantization: FP8 detected. <br>
+                [INFO] Memory: 128GB VRAM allocated. <br>
+                [EXEC] Parsing 1,452 files...
+              </div>
+              <div class="flex items-center gap-4 text-emerald-400 text-xs uppercase font-black">
+                <i data-lucide="loader" class="w-4 h-4 animate-spin"></i>
+                Synchronizing mechanical layers...
+              </div>
+            </div>
+            <div class="mt-8 pt-8 border-t border-white/10 flex items-center justify-between">
+              <span class="text-[10px] uppercase font-black tracking-widest text-slate-500">OP_CODE ARCHITECT: Kazi Musharraf</span>
+              <span class="text-emerald-500 font-bold text-xl animate-pulse">●</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── PROVIDERS ─── -->
+  <section id="providers" class="py-32 px-6">
+    <div class="max-w-7xl mx-auto flex flex-col items-center">
+      <div class="text-center mb-24">
+        <h2 class="text-xs font-black tracking-[0.8em] uppercase text-slate-400 mb-8">Hardware Hub</h2>
+        <h3 class="text-4xl md:text-6xl font-heading font-black uppercase italic">Provider Roster.</h3>
+      </div>
+
+      <div class="flex flex-wrap justify-center gap-12 max-w-4xl">
+        <div class="flex flex-col items-center gap-4">
+          <div
+            class="w-24 h-24 border-4 border-black flex items-center justify-center hover:bg-black hover:text-white transition-all group">
+            <i data-lucide="zap" class="w-10 h-10 group-hover:scale-125 transition-transform"></i>
+          </div>
+          <span class="text-[10px] font-black uppercase tracking-[0.2em]">NVIDIA</span>
+        </div>
+        <div class="flex flex-col items-center gap-4">
+          <div
+            class="w-24 h-24 border-4 border-black flex items-center justify-center hover:bg-black hover:text-white transition-all group">
+            <i data-lucide="globe" class="w-10 h-10 group-hover:scale-125 transition-transform"></i>
+          </div>
+          <span class="text-[10px] font-black uppercase tracking-[0.2em]">OpenRouter</span>
+        </div>
+        <div class="flex flex-col items-center gap-4">
+          <div
+            class="w-24 h-24 border-4 border-black flex items-center justify-center hover:bg-black hover:text-white transition-all group">
+            <i data-lucide="cloud" class="w-10 h-10 group-hover:scale-125 transition-transform"></i>
+          </div>
+          <span class="text-[10px] font-black uppercase tracking-[0.2em]">Alibaba</span>
+        </div>
+        <div class="flex flex-col items-center gap-4">
+          <div
+            class="w-24 h-24 border-4 border-black flex items-center justify-center hover:bg-black hover:text-white transition-all group">
+            <i data-lucide="server" class="w-10 h-10 group-hover:scale-125 transition-transform"></i>
+          </div>
+          <span class="text-[10px] font-black uppercase tracking-[0.2em]">Groq</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── INSTALL ─── -->
+  <section id="install" class="py-48 px-6 border-t-4 border-black bg-white">
+    <div class="max-w-4xl mx-auto text-center">
+      <h3 class="text-5xl md:text-8xl font-heading font-black text-black mb-16 tracking-tighter uppercase italic">Boot
+        the <br> <span class="bg-black text-white px-6">System.</span></h3>
+
+      <div
+        class="w-full border-4 border-black p-6 bg-slate-50 mb-16 flex flex-col md:flex-row items-center gap-6 group hover:translate-x-2 hover:-translate-y-2 transition-all">
+        <div
+          class="flex-1 font-mono text-2xl py-6 px-10 text-black overflow-x-auto whitespace-nowrap scrollbar-hide text-left">
+          npm install -g opencode-ai
+        </div>
+        <button class="bg-black text-white px-14 py-6 font-black text-xl brutalist-btn uppercase active:scale-95">
+          Install
+        </button>
+      </div>
+
+      <div class="flex flex-wrap justify-center gap-12 text-[10px] font-black tracking-[0.5em] text-slate-400 italic">
+        <div class="flex items-center gap-3"><i data-lucide="check" class="w-4 h-4 text-black"></i> Open Source</div>
+        <div class="flex items-center gap-3"><i data-lucide="check" class="w-4 h-4 text-black"></i> Zero Token Cost
+        </div>
+        <div class="flex items-center gap-3"><i data-lucide="check" class="w-4 h-4 text-black"></i> Raw Utility</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── FOOTER ─── -->
+  <footer class="py-24 px-6 border-t-4 border-black bg-slate-50">
+    <div class="max-w-7xl mx-auto flex flex-col md:flex-row justify-between items-center gap-16">
+      <div class="text-center md:text-left">
+        <div class="flex items-center justify-center md:justify-start gap-4 mb-6">
+          <div class="w-10 h-10 bg-black flex items-center justify-center text-white font-black text-xl uppercase">OP
+          </div>
+          <span class="font-heading font-black text-2xl text-black uppercase tracking-widest italic">OPENCODE</span>
+        </div>
+        <p class="text-[10px] text-slate-400 font-bold uppercase tracking-[0.8em] mb-4">The Grunt Execution Engine</p>
+        <p class="text-xs text-slate-500 font-light max-w-xs italic italic italic">A raw, minimalist showcase of
+          autonomous execution engines. Designed for transparency and 0$ operational costs.</p>
+      </div>
+
+      <div class="flex flex-col items-center">
+        <div class="flex gap-12 mb-10">
+          <a href="#" class="text-slate-300 hover:text-black transition-all scale-150"><i data-lucide="twitter"
+              class="w-6 h-6"></i></a>
+          <a href="https://github.com/mk-knight23" class="text-slate-300 hover:text-black transition-all scale-150"><i
+              data-lucide="github" class="w-6 h-6"></i></a>
+          <a href="#" class="text-slate-300 hover:text-black transition-all scale-150"><i data-lucide="linkedin"
+              class="w-6 h-6"></i></a>
+        </div>
+        <div class="px-10 py-3 bg-black text-white border-2 border-black">
+          <p class="text-[10px] uppercase tracking-[1em] font-heading font-black leading-none">
+            BY <span class="italic">KAZI MUSHARRAF</span>
+          </p>
+        </div>
+      </div>
+
+      <div class="text-[10px] font-mono text-slate-400 text-center md:text-right">
+        &copy; 2026 BRUTALIST_MASTERY <br>
+        VERSION: 0.1.0_ALPHA
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    lucide.createIcons();
+
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('opacity-100', 'translate-y-0');
+        }
+      });
+    }, { threshold: 0.1 });
+
+    document.querySelectorAll('.glass-pure, h1, h3, .brutalist-btn, #engine img').forEach(el => {
+      el.classList.add('transition-all', 'duration-[800ms]', 'opacity-0', 'translate-y-12');
+      observer.observe(el);
+    });
+  </script>
+</body>
+
+</html>
