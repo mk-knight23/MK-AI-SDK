@@ -2,8 +2,8 @@
 
 # 🦞 Claw Intelligence — The Definitive AI Agent Ecosystem Hub
 
-[![Daily Research](https://github.com/mk-knight23/MK-AI-SDK/tree/main/claw/actions/workflows/daily-research.yml/badge.svg)](https://github.com/mk-knight23/MK-AI-SDK/tree/main/claw/actions/workflows/daily-research.yml)
-[![Data Validation](https://github.com/mk-knight23/MK-AI-SDK/tree/main/claw/actions/workflows/validate-data.yml/badge.svg)](https://github.com/mk-knight23/MK-AI-SDK/tree/main/claw/actions/workflows/validate-data.yml)
+[![Daily Research](https://github.com/mk-knight23/MK-AI-SDK/actions/workflows/claw-research.yml/badge.svg)](https://github.com/mk-knight23/MK-AI-SDK/actions/workflows/claw-research.yml)
+[![Data Validation](https://github.com/mk-knight23/MK-AI-SDK/actions/workflows/projects.yml/badge.svg)](https://github.com/mk-knight23/MK-AI-SDK/actions/workflows/projects.yml)
 
 > Tracking **228+ projects** across **17 categories** in the fastest-growing open-source AI agent ecosystem — "Lobster Fever" 🦞
 
