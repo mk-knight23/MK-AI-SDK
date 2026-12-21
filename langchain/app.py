@@ -3,7 +3,7 @@
 from pathlib import Path
 import sys
 
-sys.path.append(str(Path(__file__).resolve().parent / "core"))
+sys.path.append(str(Path(__file__).resolve().parents[1] / "core"))
 from agents_army_core import MissionRequest, build_mission_plan, render_system_instructions
 
 
