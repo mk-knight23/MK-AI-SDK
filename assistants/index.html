@@ -1,0 +1,513 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AI Assistants Ecosystem | Kazi Musharraf — Agentic AI Engineer</title>
+  <meta name="description" content="Explore the AI Assistants Ecosystem by Kazi Musharraf: developer workflows using Claude, Cursor, OpenCode and GitHub Copilot for agentic software engineering.">
+
+  <!-- UI UX Pro Max: Spectrum Standard CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&family=Inter:wght@300;400;500;600&family=JetBrains+Mono&display=swap"
+    rel="stylesheet">
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+            heading: ['Outfit', 'sans-serif'],
+            mono: ['JetBrains Mono', 'monospace'],
+          },
+          colors: {
+            hub: {
+              active: '#FACC15',
+              thinking: '#10B981',
+              craft: '#FB923C',
+              verify: '#84CC16',
+              raw: '#64748B',
+              bg: '#FFFFFF',
+            }
+          },
+          animation: {
+            'mesh-slow': 'mesh 15s linear infinite',
+            'float-soft': 'float 8s ease-in-out infinite',
+          },
+          keyframes: {
+            mesh: {
+              '0%': { backgroundPosition: '0% 50%' },
+              '50%': { backgroundPosition: '100% 50%' },
+              '100%': { backgroundPosition: '0% 50%' },
+            },
+            float: {
+              '0%, 100%': { transform: 'translateY(0) scale(1)' },
+              '50%': { transform: 'translateY(-20px) scale(1.05)' },
+            }
+          }
+        }
+      }
+    }
+  </script>
+
+  <style>
+    body {
+      background-color: #FFFFFF;
+      color: #0F172A;
+      overflow-x: hidden;
+    }
+
+    .glass-spectrum {
+      background: rgba(255, 255, 255, 0.6);
+      backdrop-filter: blur(20px);
+      -webkit-backdrop-filter: blur(20px);
+      border: 1px solid rgba(0, 0, 0, 0.05);
+      box-shadow: 0 10px 40px rgba(0, 0, 0, 0.03);
+    }
+
+    .mesh-gradient {
+      background: linear-gradient(-45deg, #FACC15, #10B981, #FB923C, #84CC16, #3B82F6);
+      background-size: 400% 400%;
+      animation: mesh 20s infinite;
+    }
+
+    .rainbow-text {
+      background: linear-gradient(to right, #FACC15, #10B981, #FB923C, #84CC16, #3B82F6);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-size: 200% auto;
+      animation: mesh 5s linear infinite;
+    }
+
+    .floating-mesh {
+      position: absolute;
+      border-radius: 50%;
+      filter: blur(100px);
+      z-index: -1;
+      opacity: 0.1;
+      animation: float-soft 12s infinite ease-in-out;
+    }
+
+    ::-webkit-scrollbar {
+      width: 4px;
+    }
+
+    ::-webkit-scrollbar-track {
+      background: #FFFFFF;
+    }
+
+    ::-webkit-scrollbar-thumb {
+      background: linear-gradient(#FACC15, #3B82F6);
+      border-radius: 10px;
+    }
+  </style>
+
+  <!-- Search and social discovery: canonical project page and creator identity -->
+  <link rel="canonical" href="https://ai-coding-portfolio.vercel.app/">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <meta name="author" content="Kazi Musharraf">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="AI Assistants Ecosystem | Kazi Musharraf — Agentic AI Engineer">
+  <meta property="og:description" content="Explore the AI Assistants Ecosystem by Kazi Musharraf: developer workflows using Claude, Cursor, OpenCode and GitHub Copilot for agentic software engineering.">
+  <meta property="og:url" content="https://ai-coding-portfolio.vercel.app/">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="AI Assistants Ecosystem | Kazi Musharraf — Agentic AI Engineer">
+  <meta name="twitter:description" content="Explore the AI Assistants Ecosystem by Kazi Musharraf: developer workflows using Claude, Cursor, OpenCode and GitHub Copilot for agentic software engineering.">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"AI Assistants Ecosystem | Kazi Musharraf — Agentic AI Engineer","url":"https://ai-coding-portfolio.vercel.app/","description":"Explore the AI Assistants Ecosystem by Kazi Musharraf: developer workflows using Claude, Cursor, OpenCode and GitHub Copilot for agentic software engineering.","author":{"@type":"Person","name":"Kazi Musharraf","alternateName":"Musharraf Kazi","url":"https://www.mkazi.live/","sameAs":["https://github.com/mk-knight23"]},"isPartOf":{"@type":"WebSite","name":"Kazi Musharraf Portfolio","url":"https://www.mkazi.live/"}}</script>
+</head>
+
+<body class="font-sans selection:bg-slate-900 selection:text-white relative">
+
+  <!-- ─── MESH BLOBS ─── -->
+  <div class="floating-mesh w-[800px] h-[800px] bg-yellow-100 top-[-10%] right-[-10%]"></div>
+  <div class="floating-mesh w-[600px] h-[600px] bg-emerald-100 bottom-[-10%] left-[-10%]"></div>
+  <div class="fixed top-0 left-0 w-full h-1.5 mesh-gradient z-[100]"></div>
+
+  <!-- ─── NAV ─── -->
+  <nav
+    class="fixed top-8 left-1/2 -translate-x-1/2 w-[92%] max-w-7xl z-50 glass-spectrum rounded-[2.5rem] px-10 py-5 flex items-center justify-between">
+    <div class="flex items-center gap-4">
+      <div
+        class="w-10 h-10 rounded-xl mesh-gradient flex items-center justify-center shadow-xl rotate-45 border border-white/50">
+        <i data-lucide="layout-grid" class="text-white w-6 h-6 -rotate-45"></i>
+      </div>
+      <span class="font-heading font-black text-2xl tracking-tighter text-slate-900 uppercase">Ecosystem <span
+          class="rainbow-text italic">Core</span></span>
+    </div>
+
+    <div class="hidden lg:flex items-center gap-10 text-[10px] font-black uppercase tracking-[0.4em] text-slate-400">
+      <a href="#matrix" class="hover:text-slate-900 transition-all">Matrix</a>
+      <a href="#loop" class="hover:text-slate-900 transition-all">The Loop</a>
+      <a href="#setup" class="hover:text-slate-900 transition-all">Setup</a>
+    </div>
+
+    <div class="flex items-center gap-6">
+      <div class="hidden sm:block text-right leading-none">
+        <p class="text-[8px] font-mono text-slate-300 uppercase tracking-[0.2em] mb-1">Lead Architect</p>
+        <p class="text-xs font-heading font-black text-slate-900 uppercase tracking-tighter">Kazi Musharraf</p>
+      </div>
+      <a href="https://github.com/mk-knight23" target="_blank"
+        class="w-12 h-12 glass-spectrum rounded-2xl flex items-center justify-center hover:bg-slate-50 transition-all group">
+        <i data-lucide="github" class="w-6 h-6 text-slate-300 group-hover:text-slate-900 transition-colors"></i>
+      </a>
+    </div>
+  </nav>
+
+  <!-- ─── HERO ─── -->
+  <section class="pt-64 pb-32 px-6">
+    <div class="max-w-6xl mx-auto flex flex-col items-center text-center">
+      <div class="px-6 py-2 rounded-full glass-spectrum mb-12 border border-slate-100 italic">
+        <span class="text-[10px] font-mono font-black tracking-[0.5em] text-slate-900 uppercase">Unified Command Deck |
+          v4.0</span>
+      </div>
+
+      <h1
+        class="text-6xl md:text-[8.5rem] font-heading font-black text-slate-900 leading-[0.85] tracking-tighter uppercase mb-12">
+        Command <br> <span class="rainbow-text italic">The Spectrum.</span>
+      </h1>
+
+      <p class="max-w-3xl text-xl md:text-3xl text-slate-400 font-light leading-relaxed mb-20">
+        The master orchestrator for a high-reasoning agentic future. Pure whitespace, vibrant colors, and zero friction.
+        Engineered by <span class="text-slate-900 font-bold border-b-4 border-slate-100">Kazi Musharraf</span>.
+      </p>
+
+      <div class="flex flex-wrap items-center justify-center gap-10 mb-32">
+        <a href="#map" class="bg-indigo-600 text-white px-14 py-7 rounded-full font-black text-2xl hover:scale-105 transition-all shadow-[0_20px_60px_rgba(79,70,229,0.3)] uppercase tracking-tighter">
+          Explore Unified Map
+        </a>
+        <a href="#benchmarks" class="text-slate-900 font-black text-xl flex items-center gap-4 group px-6">
+          System Benchmarks <i data-lucide="bar-chart-3" class="w-8 h-8 group-hover:translate-x-2 transition-transform text-indigo-600"></i>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── UNIFIED SPECTRUM MAP (NEW) ─── -->
+  <section id="map" class="py-32 px-6 bg-slate-50/50">
+    <div class="max-w-7xl mx-auto">
+      <div class="flex flex-col md:flex-row justify-between items-end mb-24 gap-12 text-left">
+        <div class="max-w-2xl">
+          <h2 class="text-5xl md:text-7xl font-heading font-black text-slate-900 mb-8 tracking-tighter uppercase leading-none">
+            The Neural <br> <span class="text-indigo-600">Ecosystem.</span>
+          </h2>
+          <p class="text-xl text-slate-400 font-light leading-relaxed mb-8">
+            The Spectrum Ecosystem is a unified organism of six specialized hubs. Controlled by the **Antigravity Orchestrator**, every action is synchronized via a global neural link to ensure architectural perfection.
+          </p>
+        </div>
+        <div class="flex gap-4">
+          <div class="px-8 py-5 glass-mural rounded-3xl border border-indigo-100 bg-white">
+            <p class="text-[10px] font-mono font-black text-indigo-600 uppercase tracking-widest mb-2">Total Repos</p>
+            <p class="text-2xl font-heading font-black text-slate-900">06 Primary</p>
+          </div>
+          <div class="px-8 py-5 glass-mural rounded-3xl border border-indigo-100 bg-white">
+            <p class="text-[10px] font-mono font-black text-indigo-600 uppercase tracking-widest mb-2">Sync Parity</p>
+            <p class="text-2xl font-heading font-black text-slate-900">100% Core</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-10">
+        <!-- Node 1 -->
+        <div class="glass-mural p-12 rounded-[3.5rem] hover:shadow-2xl transition-all group">
+          <div class="w-14 h-14 bg-indigo-50 rounded-2xl flex items-center justify-center mb-8 text-indigo-600 group-hover:bg-indigo-600 group-hover:text-white transition-all">
+            <i data-lucide="brain" class="w-7 h-7"></i>
+          </div>
+          <h4 class="text-2xl font-heading font-black text-slate-900 mb-4 uppercase italic tracking-tighter">Claude Hub</h4>
+          <p class="text-sm text-slate-400 font-light leading-relaxed italic">Reasoning & Logic Hub. Responsible for technical specifications and complex architectural planning.</p>
+        </div>
+        <!-- Node 2 -->
+        <div class="glass-mural p-12 rounded-[3.5rem] hover:shadow-2xl transition-all group">
+          <div class="w-14 h-14 bg-indigo-50 rounded-2xl flex items-center justify-center mb-8 text-indigo-600 group-hover:bg-indigo-600 group-hover:text-white transition-all">
+            <i data-lucide="edit-3" class="w-7 h-7"></i>
+          </div>
+          <h4 class="text-2xl font-heading font-black text-slate-900 mb-4 uppercase italic tracking-tighter">Cursor Hub</h4>
+          <p class="text-sm text-slate-400 font-light leading-relaxed italic">Semantic Editing Hub. High-fidelity multi-file refactoring and local codebase indexing.</p>
+        </div>
+        <!-- Node 3 -->
+        <div class="glass-mural p-12 rounded-[3.5rem] hover:shadow-2xl transition-all group">
+          <div class="w-14 h-14 bg-indigo-50 rounded-2xl flex items-center justify-center mb-8 text-indigo-600 group-hover:bg-indigo-600 group-hover:text-white transition-all">
+            <i data-lucide="binary" class="w-7 h-7"></i>
+          </div>
+          <h4 class="text-2xl font-heading font-black text-slate-900 mb-4 uppercase italic tracking-tighter">Opencode Hub</h4>
+          <p class="text-sm text-slate-400 font-light leading-relaxed italic">Mechanical Efficiency Hub. Powered by NVIDIA NIM for zero-latency execution.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── ECOSYSTEM BENCHMARKS (Expanded) ─── -->
+  <section id="benchmarks" class="py-32 px-6">
+    <div class="max-w-6xl mx-auto border-t border-slate-100 pt-32">
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-32 items-center">
+        <div>
+          <div class="text-[10px] font-mono font-black text-indigo-600 uppercase tracking-[0.5em] mb-10">Global Performance</div>
+          <h2 class="text-6xl font-heading font-black text-slate-900 mb-12 tracking-tighter uppercase italic leading-none">
+            Architectural <br> <span class="text-indigo-600">Authority.</span>
+          </h2>
+          <p class="text-xl text-slate-400 font-light leading-relaxed mb-16 italic">
+            Maintaining a multi-repo ecosystem requires more than just code; it requires **Governed Execution**. The Spectrum Hub ensures that every agent respects the authoritative design tokens of Kazi Musharraf.
+          </p>
+          
+          <div class="space-y-12">
+            <div>
+              <div class="flex justify-between mb-4">
+                <span class="text-[10px] font-black uppercase text-slate-900">Inter-Agent Latency</span>
+                <span class="text-[10px] font-mono text-indigo-600">&lt; 15ms</span>
+              </div>
+              <div class="w-full h-1 bg-slate-100 overflow-hidden">
+                <div class="w-[98%] h-full bg-indigo-600"></div>
+              </div>
+            </div>
+            <div>
+              <div class="flex justify-between mb-4">
+                <span class="text-[10px] font-black uppercase text-slate-900">Architectural Parity</span>
+                <span class="text-[10px] font-mono text-indigo-600">100.0%</span>
+              </div>
+              <div class="w-full h-1 bg-slate-100 overflow-hidden">
+                <div class="w-full h-full bg-indigo-600"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+        
+        <div class="relative">
+          <div class="absolute -inset-10 bg-indigo-600/5 blur-3xl rounded-full"></div>
+          <div class="relative glass-mural p-12 rounded-[5rem] border border-indigo-100/20">
+            <div class="font-mono text-sm space-y-6">
+              <div class="flex items-center justify-between border-b border-indigo-50 pb-4">
+                <span class="text-indigo-600 font-black uppercase text-[10px]">Ecosystem Monitor v4.0</span>
+                <span class="text-slate-300 text-[8px]">HEARTBEAT_ACTIVE</span>
+              </div>
+              <div class="space-y-4">
+                <div class="flex gap-4">
+                  <span class="text-slate-300 shrink-0">@Global:</span>
+                  <p class="text-slate-800 italic">"Verifying cross-repo branding for 'Kazi Musharraf'..."</p>
+                </div>
+                <div class="flex gap-4">
+                  <span class="text-slate-300 shrink-0">@Global:</span>
+                  <p class="text-slate-800 italic">"Synchronizing Spectrum Mural tokens to all 6 hubs."</p>
+                </div>
+                <div class="flex items-center gap-4 text-green-600 text-xs font-black uppercase tracking-tighter">
+                  <i data-lucide="check-circle" class="w-4 h-4"></i>
+                  Parity Verified: Total Sync Completion.
+                </div>
+              </div>
+              <div class="pt-6 border-t border-indigo-50 flex items-center justify-between">
+                <span class="text-[10px] uppercase font-black tracking-widest text-slate-300 italic">Master: Kazi Musharraf</span>
+                <span class="text-indigo-600 font-bold text-xl animate-pulse">●</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── CAPABILITY MATRIX ─── -->
+  <section id="matrix" class="py-32 px-6 bg-slate-50/50">
+    <div class="max-w-7xl mx-auto">
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+
+        <!-- Antigravity -->
+        <div
+          class="glass-spectrum p-12 rounded-[4rem] hover:shadow-2xl transition-all border-b-4 border-hub-active group">
+          <i data-lucide="zap" class="text-hub-active w-10 h-10 mb-8 group-hover:scale-110 transition-transform"></i>
+          <h4 class="text-2xl font-heading font-black text-slate-900 mb-4 tracking-tighter uppercase italic">ANTIGRAVITY
+          </h4>
+          <p class="text-sm text-slate-400 font-light leading-relaxed italic mb-8">Command deck for energetic
+            multi-agent orchestration.</p>
+          <div class="text-[9px] font-mono font-black uppercase text-hub-active">Tier 1: Control</div>
+        </div>
+
+        <!-- Claude -->
+        <div
+          class="glass-spectrum p-12 rounded-[4rem] hover:shadow-2xl transition-all border-b-4 border-hub-thinking group">
+          <i data-lucide="brain"
+            class="text-hub-thinking w-10 h-10 mb-8 group-hover:scale-110 transition-transform"></i>
+          <h4 class="text-2xl font-heading font-black text-slate-900 mb-4 tracking-tighter uppercase italic">CLAUDE</h4>
+          <p class="text-sm text-slate-400 font-light leading-relaxed italic mb-8">Humanist reasoning engine for complex
+            logic loops.</p>
+          <div class="text-[9px] font-mono font-black uppercase text-hub-thinking">Tier 2: Logic</div>
+        </div>
+
+        <!-- Cursor -->
+        <div
+          class="glass-spectrum p-12 rounded-[4rem] hover:shadow-2xl transition-all border-b-4 border-hub-craft group">
+          <i data-lucide="edit-3" class="text-hub-craft w-10 h-10 mb-8 group-hover:scale-110 transition-transform"></i>
+          <h4 class="text-2xl font-heading font-black text-slate-900 mb-4 tracking-tighter uppercase italic">CURSOR</h4>
+          <p class="text-sm text-slate-400 font-light leading-relaxed italic mb-8">Premium semantic editing with
+            artisanal focus.</p>
+          <div class="text-[9px] font-mono font-black uppercase text-hub-craft">Tier 3: Craft</div>
+        </div>
+
+        <!-- Copilot -->
+        <div
+          class="glass-spectrum p-12 rounded-[4rem] hover:shadow-2xl transition-all border-b-4 border-hub-verify group">
+          <i data-lucide="github" class="text-hub-verify w-10 h-10 mb-8 group-hover:scale-110 transition-transform"></i>
+          <h4 class="text-2xl font-heading font-black text-slate-900 mb-4 tracking-tighter uppercase italic">COPILOT
+          </h4>
+          <p class="text-sm text-slate-400 font-light leading-relaxed italic mb-8">Industrial security auditing and PR
+            governance.</p>
+          <div class="text-[9px] font-mono font-black uppercase text-hub-verify">Tier 4: Audit</div>
+        </div>
+
+        <!-- Opencode -->
+        <div class="glass-spectrum p-12 rounded-[4rem] hover:shadow-2xl transition-all border-b-4 border-hub-raw group">
+          <i data-lucide="terminal" class="text-hub-raw w-10 h-10 mb-8 group-hover:scale-110 transition-transform"></i>
+          <h4 class="text-2xl font-heading font-black text-slate-900 mb-4 tracking-tighter uppercase italic">OPENCODE
+          </h4>
+          <p class="text-sm text-slate-400 font-light leading-relaxed italic mb-8">Zero-cost mechanical execution for
+            repetitive tasks.</p>
+          <div class="text-[9px] font-mono font-black uppercase text-hub-raw">Tier 5: Execution</div>
+        </div>
+
+        <!-- Hub -->
+        <div
+          class="glass-spectrum p-12 rounded-[4rem] hover:shadow-2xl transition-all mesh-gradient text-white border-0 group">
+          <i data-lucide="layout-dashboard"
+            class="text-white w-10 h-10 mb-8 group-hover:rotate-45 transition-transform duration-1000"></i>
+          <h4 class="text-2xl font-heading font-black mb-4 tracking-tighter uppercase italic">CORE</h4>
+          <p class="text-white/70 text-sm font-light leading-relaxed italic mb-8">The central truth engine and
+            standardized parity hub.</p>
+          <div class="text-[9px] font-mono font-black uppercase text-white">Universal Layer</div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── THE LOOP ─── -->
+  <section id="loop" class="py-48 px-6 text-center">
+    <div class="max-w-4xl mx-auto">
+      <h3 class="text-5xl md:text-7xl font-heading font-black text-slate-900 mb-16 tracking-tighter uppercase italic">
+        The Hybrid Iteration.</h3>
+
+      <div class="flex flex-col md:flex-row items-center justify-center gap-8 md:gap-20">
+        <div class="flex flex-col items-center gap-6">
+          <div
+            class="w-24 h-24 rounded-full glass-spectrum border border-hub-active flex items-center justify-center shadow-lg shadow-yellow-100">
+            <i data-lucide="brain" class="text-hub-active w-8 h-8"></i>
+          </div>
+          <span class="text-[10px] font-black uppercase tracking-widest text-slate-400">1. Strategy</span>
+        </div>
+        <div class="hidden md:block w-12 h-0.5 bg-slate-100"></div>
+        <div class="flex flex-col items-center gap-6">
+          <div
+            class="w-24 h-24 rounded-full glass-spectrum border border-hub-thinking flex items-center justify-center shadow-lg shadow-emerald-100">
+            <i data-lucide="code-2" class="text-hub-thinking w-8 h-8"></i>
+          </div>
+          <span class="text-[10px] font-black uppercase tracking-widest text-slate-400">2. Execution</span>
+        </div>
+        <div class="hidden md:block w-12 h-0.5 bg-slate-100"></div>
+        <div class="flex flex-col items-center gap-6">
+          <div
+            class="w-24 h-24 rounded-full glass-spectrum border border-hub-verify flex items-center justify-center shadow-lg shadow-lime-100">
+            <i data-lucide="shield-check" class="text-hub-verify w-8 h-8"></i>
+          </div>
+          <span class="text-[10px] font-black uppercase tracking-widest text-slate-400">3. Verify</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── SETUP ─── -->
+  <section id="setup" class="py-32 px-6 border-t border-slate-100">
+    <div class="max-w-4xl mx-auto flex flex-col items-center text-center">
+      <h3 class="text-5xl md:text-8xl font-heading font-black text-slate-900 mb-16 tracking-tighter uppercase italic">
+        Scale Your <span class="rainbow-text">Genius.</span></h3>
+
+      <div
+        class="w-full glass-spectrum p-4 rounded-[3.5rem] mb-16 flex flex-col md:flex-row items-center gap-6 group overflow-hidden border border-slate-100/50">
+        <div class="absolute inset-0 mesh-gradient opacity-0 group-hover:opacity-5 transition-all"></div>
+        <div
+          class="flex-1 font-mono text-2xl py-8 px-12 text-slate-900 overflow-x-auto whitespace-nowrap scrollbar-hide text-left italic">
+          ./scripts/init-ecosystem.sh --all
+        </div>
+        <button
+          class="mesh-gradient text-white px-16 py-8 rounded-[2.5rem] font-black text-2xl shadow-2xl transition-all hover:scale-105 active:scale-95 uppercase italic">
+          Boot Hub
+        </button>
+      </div>
+
+      <div class="flex flex-wrap justify-center gap-12 text-[10px] font-black tracking-[0.6em] text-slate-400 italic">
+        <div class="flex items-center gap-3"><i data-lucide="check" class="w-4 h-4 text-hub-active"></i> All-In-One
+        </div>
+        <div class="flex items-center gap-3"><i data-lucide="check" class="w-4 h-4 text-hub-thinking"></i> Zero Overhead
+        </div>
+        <div class="flex items-center gap-3"><i data-lucide="check" class="w-4 h-4 text-hub-verify"></i> Elite Parity
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── FOOTER ─── -->
+  <footer class="py-24 px-6 border-t border-slate-100 bg-white relative">
+    <div class="max-w-7xl mx-auto flex flex-col lg:flex-row justify-between items-center lg:items-end gap-20">
+      <div class="text-center lg:text-left">
+        <div class="flex items-center justify-center lg:justify-start gap-4 mb-8">
+          <div class="w-12 h-12 rounded-xl mesh-gradient flex items-center justify-center rotate-45 shadow-xl"><i
+              data-lucide="layout-grid" class="w-6 h-6 text-white -rotate-45"></i></div>
+          <span
+            class="font-heading font-black text-3xl text-slate-900 tracking-widest uppercase italic leading-none">ECOSYSTEM</span>
+        </div>
+        <p class="text-[10px] text-slate-300 font-bold uppercase tracking-[0.8em] mb-4 italic">Unified Command
+          Infrastructure</p>
+        <p class="text-xs text-slate-400 font-light max-w-xs italic italic">The definitive hub for autonomous software
+          engineering. Orchestrating the future of high-reasoning agentic loops.</p>
+        <div class="pt-10 flex gap-4">
+          <div
+            class="px-5 py-2 glass-spectrum rounded-full text-[9px] font-black uppercase text-hub-active border border-hub-active/20 tracking-widest italic">
+            Stable Release: 4.0.0</div>
+          <div
+            class="px-5 py-2 glass-spectrum rounded-full text-[9px] font-black uppercase text-hub-thinking border border-hub-thinking/20 tracking-widest italic">
+            Status: Online</div>
+        </div>
+      </div>
+
+      <div class="flex flex-col items-center lg:items-end">
+        <div class="flex gap-12 mb-12">
+          <a href="#" class="text-slate-200 hover:text-slate-900 transition-all scale-150"><i data-lucide="twitter"
+              class="w-6 h-6"></i></a>
+          <a href="https://github.com/mk-knight23"
+            class="text-slate-200 hover:text-slate-900 transition-all scale-150"><i data-lucide="github"
+              class="w-6 h-6"></i></a>
+          <a href="#" class="text-slate-200 hover:text-slate-900 transition-all scale-150"><i data-lucide="linkedin"
+              class="w-6 h-6"></i></a>
+        </div>
+        <div class="text-right">
+          <p class="text-[10px] uppercase tracking-[0.8em] font-heading font-black text-slate-200 mb-2">Architected By
+          </p>
+          <p class="text-3xl font-heading font-black text-slate-900 tracking-[0.1em] uppercase italic">KAZI MUSHARRAF
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <div
+      class="max-w-7xl mx-auto mt-24 pt-12 border-t border-slate-50 text-[10px] font-mono text-slate-200 text-center uppercase tracking-[0.5em] italic">
+      &copy; 2026 AI Assistant Core. Global Parity Verified.
+    </div>
+  </footer>
+
+  <script>
+    lucide.createIcons();
+
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('opacity-100', 'translate-y-0');
+        }
+      });
+    }, { threshold: 0.1 });
+
+    document.querySelectorAll('.glass-spectrum, h1, h3, #matrix > div').forEach(el => {
+      el.classList.add('transition-all', 'duration-[2000ms]', 'opacity-0', 'translate-y-20');
+      observer.observe(el);
+    });
+  </script>
+</body>
+
+</html>

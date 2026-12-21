@@ -1,0 +1,46 @@
+name: "🦞 Daily GitHub Research"
+
+on:
+  schedule:
+    - cron: "0 6 * * *"  # Daily at 6 AM UTC
+  workflow_dispatch: # Manual trigger
+
+permissions:
+  contents: write
+
+jobs:
+  research:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Run GitHub Research
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python3 scripts/research_github.py
+
+      - name: Generate Documentation
+        run: python3 scripts/generate_docs.py
+
+      - name: Validate Data
+        run: python3 scripts/validate_data.py
+
+      - name: Check for changes
+        id: changes
+        run: |
+          git diff --quiet data/ docs/ || echo "changed=true" >> "$GITHUB_OUTPUT"
+
+      - name: Commit & Push
+        if: steps.changes.outputs.changed == 'true'
+        run: |
+          git config user.name "Claw Research Bot"
+          git config user.email "research@claw-intelligence.dev"
+          git add data/ docs/
+          git commit -m "chore: daily research update — $(date +%Y-%m-%d)"
+          git push

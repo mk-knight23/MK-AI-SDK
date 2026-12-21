@@ -1,0 +1,11 @@
+name: Assistant bundles
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  bundles:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: node --test test/*.test.cjs opencode/test/*.test.cjs
+      - run: git ls-files -z '*.sh' | xargs -0 -n1 bash -n

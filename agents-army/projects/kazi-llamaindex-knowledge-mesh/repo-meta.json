@@ -1,0 +1,6 @@
+{
+  "name": "kazi-llamaindex-knowledge-mesh",
+  "description": "Data-ingestion and retrieval mesh for mission intelligence",
+  "topics": ["llamaindex, rag, retrieval, knowledge-graph, python"],
+  "homepage": "https://mk-knight23.github.io/kazi-llamaindex-knowledge-mesh"
+}

@@ -1,0 +1,6 @@
+{
+  "name": "kazi-anthropic-trust-core",
+  "description": "Claude-centered secure agent runtime with policy-first design",
+  "topics": ["anthropic, claude, security, mcp, python"],
+  "homepage": "https://mk-knight23.github.io/kazi-anthropic-trust-core"
+}

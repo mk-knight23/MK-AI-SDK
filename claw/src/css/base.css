@@ -1,0 +1,88 @@
+/* ============================================
+   🦞 CLAW INTELLIGENCE — BASE STYLES
+   Reset, body, ambient background, utilities
+   ============================================ */
+
+/* ── Reset ── */
+*, *::before, *::after {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+    font-family: var(--font-primary);
+    background: var(--bg-primary);
+    color: var(--text-primary);
+    line-height: 1.6;
+    min-height: 100vh;
+    overflow-x: hidden;
+    transition: background var(--transition-normal), color var(--transition-normal);
+}
+
+/* ── Ambient Background ── */
+.ambient-bg {
+    position: fixed;
+    inset: 0;
+    z-index: -1;
+    overflow: hidden;
+    pointer-events: none;
+}
+
+.blob {
+    position: absolute;
+    border-radius: 50%;
+    filter: blur(120px);
+    opacity: 0.8;
+    animation: blobFloat 20s ease-in-out infinite alternate;
+}
+
+.blob-1 { width: 600px; height: 600px; background: var(--blob-1); top: -10%; left: -5%; animation-duration: 22s; }
+.blob-2 { width: 500px; height: 500px; background: var(--blob-2); top: 40%; right: -10%; animation-duration: 18s; animation-delay: -5s; }
+.blob-3 { width: 450px; height: 450px; background: var(--blob-3); bottom: -5%; left: 30%; animation-duration: 25s; animation-delay: -10s; }
+.blob-4 { width: 350px; height: 350px; background: var(--blob-4); top: 20%; left: 50%; animation-duration: 30s; animation-delay: -15s; }
+
+@keyframes blobFloat {
+    0% { transform: translate(0, 0) scale(1); }
+    33% { transform: translate(40px, -30px) scale(1.05); }
+    66% { transform: translate(-20px, 30px) scale(0.95); }
+    100% { transform: translate(30px, -20px) scale(1.02); }
+}
+
+/* ── Glass Utilities ── */
+.glass {
+    background: var(--glass-bg);
+    backdrop-filter: blur(var(--glass-blur));
+    -webkit-backdrop-filter: blur(var(--glass-blur));
+    border: 1px solid var(--glass-border);
+}
+
+.glass-subtle {
+    background: var(--surface);
+    border: 1px solid var(--border);
+}
+
+/* ── Scroll ── */
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: var(--border); border-radius: var(--radius-full); }
+::-webkit-scrollbar-thumb:hover { background: var(--border-hover); }
+
+/* ── Focus Ring ── */
+:focus-visible {
+    outline: 2px solid var(--accent-1);
+    outline-offset: 2px;
+    border-radius: var(--radius-sm);
+}
+
+/* ── Selection ── */
+::selection {
+    background: rgba(99, 102, 241, 0.3);
+    color: var(--text-primary);
+}

@@ -1,0 +1,6 @@
+{
+  "name": "kazi-haystack-pipeline-forge",
+  "description": "Composable retrieval and NLP pipelines for production intelligence",
+  "topics": ["haystack, pipelines, search, rag, nlp"],
+  "homepage": "https://mk-knight23.github.io/kazi-haystack-pipeline-forge"
+}

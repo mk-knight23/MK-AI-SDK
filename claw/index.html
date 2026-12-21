@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Claw Intelligence — 228+ AI Agent Projects Tracked Live</title>
+    <meta name="description" content="The definitive intelligence hub for the Claw AI agent ecosystem. 228+ projects across 17 categories, powered by live GitHub research.">
+    <meta name="author" content="Kazi (mk-knight23)">
+    <meta name="robots" content="index, follow">
+    <meta property="og:title" content="Claw Intelligence — The Lobster Fever Phenomenon">
+    <meta property="og:description" content="228+ AI agent projects tracked live across 17 categories.">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="https://img.shields.io/badge/tracking-228%2B%20AI%20agent%20projects-6366f1?style=for-the-badge&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHRleHQgeT0iMTgiIGZvbnQtc2l6ZT0iMTgiPvCfpJ48L3RleHQ+PC9zdmc+">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Claw Intelligence — 228+ AI Agent Projects Tracked Live">
+    <meta name="twitter:description" content="The definitive intelligence hub for the Claw AI agent ecosystem.">
+    <link rel="icon" type="image/svg+xml" href="src/assets/favicon.svg">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="src/css/tokens.css">
+    <link rel="stylesheet" href="src/css/base.css">
+    <link rel="stylesheet" href="src/css/components.css">
+    <link rel="stylesheet" href="src/css/layout.css">
+    <link rel="stylesheet" href="src/css/responsive.css">
+</head>
+<body>
+    <!-- Ambient Background -->
+    <div class="ambient-bg">
+        <div class="blob blob-1"></div>
+        <div class="blob blob-2"></div>
+        <div class="blob blob-3"></div>
+        <div class="blob blob-4"></div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar glass" id="navbar">
+        <div class="nav-brand">
+            <div class="logo" aria-hidden="true">🦞</div>
+            <h1>Claw Intelligence</h1>
+        </div>
+        <div class="nav-actions">
+            <a href="docs/claw_research_documentation.md" target="_blank" class="nav-link" aria-label="View documentation">Docs</a>
+            <a href="PROJECT_BRAIN.md" target="_blank" class="nav-link" aria-label="View project brain">Brain</a>
+            <a href="data/all_claws.json" target="_blank" class="nav-link" aria-label="View raw JSON data">API</a>
+            <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">
+                <span class="theme-icon" id="themeIcon">🌙</span>
+            </button>
+        </div>
+    </nav>
+
+    <main class="container">
+        <!-- Hero Section -->
+        <header class="hero" id="hero">
+            <div class="hero-badge glass-subtle">Live GitHub Research · April 2026</div>
+            <h2 class="hero-title">
+                The <span class="gradient-text">Lobster Fever</span> Phenomenon
+            </h2>
+            <p class="hero-subtitle">
+                Tracking <strong id="heroCount">228+</strong> projects across <strong>17 categories</strong> in the fastest-growing open-source AI agent ecosystem. 
+                <span class="hero-accent">196 repos verified via live GitHub API research.</span>
+            </p>
+            <div class="freshness-badge">
+                <span class="freshness-dot"></span>
+                <span>Data refreshed daily via automated pipeline</span>
+            </div>
+        </header>
+
+        <!-- Metrics Dashboard -->
+        <section class="metrics-dashboard" id="metrics" aria-label="Ecosystem metrics">
+            <div class="metric-card glass">
+                <span class="metric-value" id="totalCount">0</span>
+                <span class="metric-label">Total Projects</span>
+            </div>
+            <div class="metric-card glass">
+                <span class="metric-value" id="verifiedCount">0</span>
+                <span class="metric-label">GitHub Verified</span>
+            </div>
+            <div class="metric-card glass">
+                <span class="metric-value" id="langCount">0</span>
+                <span class="metric-label">Languages</span>
+            </div>
+            <div class="metric-card glass">
+                <span class="metric-value" id="categoryCount">0</span>
+                <span class="metric-label">Categories</span>
+            </div>
+            <div class="metric-card glass">
+                <span class="metric-value" id="totalStars">0</span>
+                <span class="metric-label">Combined Stars</span>
+            </div>
+        </section>
+
+        <!-- Category Distribution Chart -->
+        <section class="chart-section" id="chartArea" aria-label="Category distribution chart"></section>
+
+        <!-- Controls -->
+        <section class="controls glass" aria-label="Search and filter controls">
+            <div class="search-box">
+                <svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg>
+                <input type="text" id="searchInput" placeholder="Search 228+ projects by name, language, category..." aria-label="Search projects" autocomplete="off">
+                <span class="kbd" aria-hidden="true">/</span>
+            </div>
+            <div class="filter-group">
+                <select id="categoryFilter" aria-label="Filter by category">
+                    <option value="all">All Categories</option>
+                </select>
+                <select id="languageFilter" aria-label="Filter by language">
+                    <option value="all">All Languages</option>
+                </select>
+                <select id="sortFilter" aria-label="Sort by">
+                    <option value="stars">⭐ Stars (High → Low)</option>
+                    <option value="recent">🕐 Recently Updated</option>
+                    <option value="forks">🍴 Most Forks</option>
+                    <option value="name">A → Z Name</option>
+                    <option value="category">Category</option>
+                </select>
+            </div>
+            <div class="export-group">
+                <button class="btn-export" id="exportCsv" aria-label="Export as CSV">
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+                    CSV
+                </button>
+                <button class="btn-export" id="exportJson" aria-label="Export as JSON">
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+                    JSON
+                </button>
+            </div>
+            <div class="results-count" id="resultsCount" aria-live="polite"></div>
+        </section>
+
+        <!-- Agent Grid -->
+        <section class="agent-grid" id="agentGrid" aria-label="Project cards"></section>
+    </main>
+
+    <!-- Card Detail Modal -->
+    <div class="modal-overlay" id="modalOverlay">
+        <div class="modal-content"></div>
+    </div>
+
+    <!-- Keyboard Help Overlay -->
+    <div class="keyboard-help" id="keyboardHelp">
+        <div class="keyboard-help-inner">
+            <h3 class="keyboard-help-title">⌨️ Keyboard Shortcuts</h3>
+            <div class="shortcut-row"><span class="shortcut-desc">Search projects</span> <span class="kbd">/</span></div>
+            <div class="shortcut-row"><span class="shortcut-desc">Clear search / Close modal</span> <span class="kbd">Esc</span></div>
+            <div class="shortcut-row"><span class="shortcut-desc">Toggle dark/light mode</span> <span class="kbd">T</span></div>
+            <div class="shortcut-row"><span class="shortcut-desc">Show this help</span> <span class="kbd">?</span></div>
+            <div class="shortcut-row"><span class="shortcut-desc">Navigate cards</span> <span class="kbd">Tab</span></div>
+            <div class="shortcut-row"><span class="shortcut-desc">Open card details</span> <span class="kbd">Enter</span></div>
+            <div class="shortcut-row"><span class="shortcut-desc">Compare projects</span> <span class="kbd">Click ✓</span></div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer glass-subtle">
+        <div class="footer-inner">
+            <p>Built by <strong>Kazi</strong> · <a href="https://github.com/mk-knight23" target="_blank">mk-knight23</a></p>
+            <p class="footer-sub">Data sourced from GitHub API · 196/228 repos verified · Automated daily research pipeline</p>
+            <p class="footer-shortcuts">Press <span class="kbd">?</span> for keyboard shortcuts</p>
+        </div>
+    </footer>
+
+    <script type="module" src="src/js/app.js"></script>
+</body>
+</html>
