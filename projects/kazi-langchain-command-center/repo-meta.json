@@ -1,0 +1,6 @@
+{
+  "name": "kazi-langchain-command-center",
+  "description": "Orchestration-focused chain composition for enterprise workflows",
+  "topics": ["langchain, agents, workflow-orchestration, python, fastapi, enterprise-ai"],
+  "homepage": "https://mk-knight23.github.io/kazi-langchain-command-center"
+}

@@ -1,0 +1,6 @@
+{
+  "name": "kazi-crewai-role-fleet",
+  "description": "Role-based autonomous crews for delegated mission execution",
+  "topics": ["crewai, role-based-agents, autonomy, task-delegation, python"],
+  "homepage": "https://mk-knight23.github.io/kazi-crewai-role-fleet"
+}

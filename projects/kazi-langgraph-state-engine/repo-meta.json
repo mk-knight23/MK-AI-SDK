@@ -1,0 +1,6 @@
+{
+  "name": "kazi-langgraph-state-engine",
+  "description": "Durable state-machine agents for long-running mission flows",
+  "topics": ["langgraph, stateful-agents, durable-execution, python, workflow"],
+  "homepage": "https://mk-knight23.github.io/kazi-langgraph-state-engine"
+}

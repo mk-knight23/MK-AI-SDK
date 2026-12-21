@@ -1,0 +1,6 @@
+{
+  "name": "kazi-vercel-ai-edge-hq",
+  "description": "Edge-native TypeScript AI app runtime for low-latency agent UX",
+  "topics": ["vercel-ai-sdk, typescript, edge, streaming, nextjs"],
+  "homepage": "https://mk-knight23.github.io/kazi-vercel-ai-edge-hq"
+}
