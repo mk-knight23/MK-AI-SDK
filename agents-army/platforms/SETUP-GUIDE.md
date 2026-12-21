@@ -1,7 +1,7 @@
 # Kazi's Agents Army — Platform Setup Guide
 
 > **Version**: 2.0 | **10 Agents** | **6 Platforms** | **Synthesized from 700+ agents, 860+ skills, 11 AI platforms**
-> **Author**: Kazi (mk-knight23) | **Repo**: https://github.com/mk-knight23/Kazis-Agents-Army
+> **Author**: Kazi (mk-knight23) | **Repo**: https://github.com/mk-knight23/MK-AI-SDK/tree/main/agents-army
 
 ---
 

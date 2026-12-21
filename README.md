@@ -1,5 +1,21 @@
 # MK AI SDK
 
+| Project | Start here |
+| --- | --- |
+| [SDK core](core/) | Agent registry, skills and mission routing |
+| [Agents Army](agents-army/) | Agent profiles, framework adapters and platform guides |
+| [AI assistants](assistants/) | Antigravity, Cursor, Copilot and OpenCode bundles |
+| [Command Center](command-center/) | Telegram control, worker and web dashboard |
+| [Claw](claw/) | Research catalogue and dataset validation |
+| [Repo Evolution](repo-evolution/) | Repository analysis and transformation pipeline |
+
+Run each project from its own folder. The Python adapters in Agents Army use symbolic links to the root SDK core and Anthropic and LangChain entry points. Enable Git symlinks on Windows. Use the root SDK Docker build instructions for those providers.
+
+[Migration record](MIGRATION.md) · [Project site](https://mk-knight23.github.io/MK-AI-SDK/)
+
+## Provider adapters
+
+
 Two Python adapters share the [mission planner and agent registry](core/agents_army_core/).
 
 | Adapter | Function |

@@ -1,7 +1,7 @@
 # Kazi's Agents Army — Google Antigravity Configuration
 
 > **Version**: 2.0 | **Agents**: 10 | **Source**: 700+ agents, 860+ skills, 11 AI platforms
-> **Author**: Kazi (mk-knight23) | **Repo**: https://github.com/mk-knight23/Kazis-Agents-Army
+> **Author**: Kazi (mk-knight23) | **Repo**: https://github.com/mk-knight23/MK-AI-SDK/tree/main/agents-army
 
 ## System Context
 
