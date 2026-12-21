@@ -62,10 +62,10 @@ According to the Cursor 3.0 (April 2026) release specifications:
 
 ## 📂 Repository Structure
 
-- [**agents/**](file:///Users/mkazi/ALL-REPO/4-AI-ASSISTANT/AI-ASSISTANT-CURSOR/agents) — specialized profiles for backend, test-writing, and rapid prototyping.
-- [**skills/**](file:///Users/mkazi/ALL-REPO/4-AI-ASSISTANT/AI-ASSISTANT-CURSOR/skills) — logic for creating new rules, migrating to skills, and updating settings.
-- [**configs/**](file:///Users/mkazi/ALL-REPO/4-AI-ASSISTANT/AI-ASSISTANT-CURSOR/configs) — `mcp.json` templates for seamless tool integration.
-- [**examples/**](file:///Users/mkazi/ALL-REPO/4-AI-ASSISTANT/AI-ASSISTANT-CURSOR/examples) — a library of high-quality `.cursorrules` for different stacks.
+- [**agents/**](./agents) — specialized profiles for backend, test-writing, and rapid prototyping.
+- [**skills/**](./skills) — logic for creating new rules, migrating to skills, and updating settings.
+- [**configs/**](./configs) — `mcp.json` templates for seamless tool integration.
+- [**examples/**](./examples) — a library of high-quality `.cursorrules` for different stacks.
 
 ---
 

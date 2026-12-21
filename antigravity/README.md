@@ -90,10 +90,10 @@ sync:
 
 ## 📂 Repository Structure
 
-- [**agents/**](file:///Users/mkazi/ALL-REPO/4-AI-ASSISTANT/AI-ASSISTANT-ANTIGRAVITY/agents) — specialized Google-tuned agents for Android, Backend, and AI engineering.
-- [**skills/**](file:///Users/mkazi/ALL-REPO/4-AI-ASSISTANT/AI-ASSISTANT-ANTIGRAVITY/skills) — Catalog of reusable agentic skills like "Claw Ecosystem" and "Repo Audit."
-- [**workflows/**](file:///Users/mkazi/ALL-REPO/4-AI-ASSISTANT/AI-ASSISTANT-ANTIGRAVITY/workflows) — Detailed patterns for performance, security, and architectural design.
-- [**configs/**](file:///Users/mkazi/ALL-REPO/4-AI-ASSISTANT/AI-ASSISTANT-ANTIGRAVITY/configs) — Runtime configurations for the Manager Surface.
+- [**agents/**](./agents) — specialized Google-tuned agents for Android, Backend, and AI engineering.
+- [**skills/**](./skills) — Catalog of reusable agentic skills like "Claw Ecosystem" and "Repo Audit."
+- [**workflows/**](./workflows) — Detailed patterns for performance, security, and architectural design.
+- [**configs/**](./configs) — Runtime configurations for the Manager Surface.
 
 ---
 

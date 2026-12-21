@@ -83,10 +83,10 @@ Optimize your Security Hub in `.github/copilot-instructions.md`:
 
 ## 📂 Repository Structure
 
-- [**agents/**](file:///Users/mkazi/ALL-REPO/4-AI-ASSISTANT/AI-ASSISTANT-GITHUB-COPILOT/agents) — profiles for "BugBot" and "Reliable Companion."
-- [**skills/**](file:///Users/mkazi/ALL-REPO/4-AI-ASSISTANT/AI-ASSISTANT-GITHUB-COPILOT/skills) — agentic skills for PR reviews, security scanning, and documentation.
-- [**workflows/**](file:///Users/mkazi/ALL-REPO/4-AI-ASSISTANT/AI-ASSISTANT-GITHUB-COPILOT/workflows) — GitHub Action templates for automated CI reviews.
-- [**configs/**](file:///Users/mkazi/ALL-REPO/4-AI-ASSISTANT/AI-ASSISTANT-GITHUB-COPILOT/configs) — behavioral settings for the Copilot extension.
+- [**agents/**](./agents) — profiles for "BugBot" and "Reliable Companion."
+- [**skills/**](./skills) — agentic skills for PR reviews, security scanning, and documentation.
+- [**workflows/**](./workflows) — GitHub Action templates for automated CI reviews.
+- [**configs/**](./configs) — behavioral settings for the Copilot extension.
 
 ---
 

@@ -1,6 +1,15 @@
+# AI Assistants Ecosystem
+
+Choose a platform and run its scripts from the corresponding directory. Each bundle includes its own setup instructions, agent roles, skills and workflows. Nested workflow files are retained as reference. Active checks run from the root.
+
+- [Antigravity](antigravity/)
+- [Cursor](cursor/)
+- [Github-Copilot](github-copilot/)
+- [Opencode](opencode/)
+
 ![AI-ASSISTANTS-ECOSYSTEM — project banner](assets/banner.svg)
 
-# 🌐 AI-ASSISTANTS-ECOSYSTEM
+## Architecture overview
 
 ![Ecosystem](https://img.shields.io/badge/Ecosystem-Master_Hub-0A0A0A?style=for-the-badge&logo=icloud)
 ![Health](https://img.shields.io/badge/Health-Perfect-22C55E?style=for-the-badge)
