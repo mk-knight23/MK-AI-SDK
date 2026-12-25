@@ -3,13 +3,13 @@
     "name": "OpenClaw",
     "repo": "github.com/openclaw/openclaw",
     "language": "TypeScript",
-    "stars": "396.7k",
+    "stars": "396.8k",
     "license": "MIT",
     "category": "Core Variant",
     "description": "The AI that really does things. Any OS. Any Platform. The lobster way. \ud83e\udd9e ",
-    "forks": 83276,
-    "open_issues": 9970,
-    "last_updated": "2026-12-24T13:15:45Z",
+    "forks": 83293,
+    "open_issues": 10154,
+    "last_updated": "2026-12-25T13:04:43Z",
     "archived": false
   },
   {
@@ -20,9 +20,9 @@
     "license": "MIT",
     "category": "Core Variant",
     "description": "Your lightweight open-source personal agent.",
-    "forks": 8850,
-    "open_issues": 656,
-    "last_updated": "2026-12-24T12:14:45Z",
+    "forks": 8851,
+    "open_issues": 620,
+    "last_updated": "2026-12-25T11:29:11Z",
     "archived": false
   },
   {
@@ -33,7 +33,7 @@
     "license": "Apache-2.0",
     "category": "Core Variant",
     "description": "Open-source Agent Operating System",
-    "forks": 2273,
+    "forks": 2274,
     "open_issues": 140,
     "last_updated": "2026-12-22T10:26:34Z",
     "archived": true
@@ -42,13 +42,13 @@
     "name": "NanoClaw",
     "repo": "github.com/qwibitai/nanoclaw",
     "language": "TypeScript",
-    "stars": "31.3k",
+    "stars": "31.4k",
     "license": "MIT",
     "category": "Core Variant",
     "description": "Your own always-on AI assistant: self-hosted, open source, lightweight. Each agent runs in its own container on your machine, on the harness you choose (Claude Code, Codex, Cursor, OpenCode). Talk to it from Slack, WhatsApp, Telegram, Discord and more.",
-    "forks": 12531,
-    "open_issues": 1080,
-    "last_updated": "2026-12-24T13:11:18Z",
+    "forks": 12533,
+    "open_issues": 1083,
+    "last_updated": "2026-12-24T18:23:26Z",
     "archived": false
   },
   {
@@ -59,8 +59,8 @@
     "license": "MIT",
     "category": "Core Variant",
     "description": "Tiny, Fast, and Deployable anywhere \u2014 automate the mundane, unleash your creativity",
-    "forks": 4321,
-    "open_issues": 37,
+    "forks": 4319,
+    "open_issues": 36,
     "last_updated": "2026-11-26T17:15:31Z",
     "archived": false
   },
@@ -72,7 +72,7 @@
     "license": "Apache-2.0",
     "category": "Core Variant",
     "description": "Run OpenClaw, (formerly Moltbot, formerly Clawdbot) on Cloudflare Workers",
-    "forks": 1684,
+    "forks": 1682,
     "open_issues": 95,
     "last_updated": "2026-05-09T02:37:13Z",
     "archived": false
@@ -81,7 +81,7 @@
     "name": "ZeroClaw",
     "repo": "github.com/theonlyhennygod/zeroclaw",
     "language": "Rust",
-    "stars": "100",
+    "stars": "101",
     "license": "Apache-2.0",
     "category": "Core Variant",
     "description": "Fast, small, and fully autonomous AI assistant infrastructure \u2014 deploy anywhere, swap anything \ud83e\udd80",
@@ -111,7 +111,7 @@
     "license": "MIT",
     "category": "Core Variant",
     "description": "TinyAGI is the agent teams orchestrator for One Person Company. (fka TinyClaw)",
-    "forks": 503,
+    "forks": 502,
     "open_issues": 72,
     "last_updated": "2026-03-30T12:34:57Z",
     "archived": false
@@ -124,8 +124,8 @@
     "license": "Apache-2.0",
     "category": "Core Variant",
     "description": "IronClaw is an Agent OS focused on privacy, security and extensibility",
-    "forks": 1478,
-    "open_issues": 1568,
+    "forks": 1477,
+    "open_issues": 1569,
     "last_updated": "2026-11-09T17:36:48Z",
     "archived": false
   },
@@ -146,7 +146,7 @@
     "license": "FSL-1.1-ALv2",
     "category": "Core Variant",
     "description": "An AI agent for teams, communities, and multi-user environments.",
-    "forks": 368,
+    "forks": 367,
     "open_issues": 187,
     "last_updated": "2026-09-25T07:10:47Z",
     "archived": false
@@ -159,7 +159,7 @@
     "license": "Apache-2.0",
     "category": "Core Variant",
     "description": "Fast, small, secure, local-first personal AI assistant infrastructure: one Rust binary for tools, memory, channels, providers, and sandboxed autonomy.",
-    "forks": 98,
+    "forks": 97,
     "open_issues": 69,
     "last_updated": "2026-12-15T07:22:46Z",
     "archived": false
@@ -172,9 +172,9 @@
     "license": "Apache-2.0",
     "category": "Core Variant",
     "description": "Run agents like Hermes, LangChain Deep Agents, and OpenClaw more securely inside NVIDIA OpenShell with managed inference",
-    "forks": 3270,
-    "open_issues": 311,
-    "last_updated": "2026-12-24T13:00:49Z",
+    "forks": 3271,
+    "open_issues": 314,
+    "last_updated": "2026-12-25T05:16:09Z",
     "archived": false
   },
   {
@@ -185,8 +185,8 @@
     "license": "MIT",
     "category": "Core Variant",
     "description": "Fastest, smallest, and fully autonomous AI assistant infrastructure written in Zig",
-    "forks": 970,
-    "open_issues": 123,
+    "forks": 969,
+    "open_issues": 124,
     "last_updated": "2026-12-14T05:12:45Z",
     "archived": false
   },
@@ -198,7 +198,7 @@
     "license": "MIT",
     "category": "Core Variant",
     "description": "\ud83e\udd80An agentic AI assistant that lives in your chats, inspired by nanoclaw and incorporating some of its design ideas. Built with Rust \ud83e\udd80",
-    "forks": 145,
+    "forks": 144,
     "open_issues": 9,
     "last_updated": "2026-12-10T22:38:22Z",
     "archived": false
@@ -343,8 +343,8 @@
     "category": "Derivatives & Variants",
     "description": "ClawX is a desktop app that provides a graphical interface for OpenClaw AI agents. It turns CLI-based AI orchestration into a desktop experience without using the terminal. China website is https://clawx.com.cn.",
     "forks": 1128,
-    "open_issues": 46,
-    "last_updated": "2026-12-24T07:48:39Z",
+    "open_issues": 47,
+    "last_updated": "2026-12-24T13:35:35Z",
     "archived": false
   },
   {
@@ -460,8 +460,8 @@
     "category": "Derivatives & Variants",
     "description": "OpenBitFun combines a high-performance agent runtime written in Rust with a polished desktop application. It pairs the depth of a Code Agent with open, general-purpose capabilities for work beyond software development.",
     "forks": 344,
-    "open_issues": 153,
-    "last_updated": "2026-12-24T12:55:01Z",
+    "open_issues": 163,
+    "last_updated": "2026-12-25T12:38:38Z",
     "archived": false
   },
   {
@@ -472,7 +472,7 @@
     "license": "Unknown",
     "category": "Derivatives & Variants",
     "description": "A pixel office for your OpenClaw: turn invisible work states into a cozy little space with characters, daily notes, and guest agents. Code under MIT; art assets for non-commercial learning only.",
-    "forks": 799,
+    "forks": 800,
     "open_issues": 21,
     "last_updated": "2026-03-11T03:53:42Z",
     "archived": false
@@ -494,7 +494,7 @@
     "license": "MIT",
     "category": "Derivatives & Variants",
     "description": "Run OpenClaw AI Gateway on Android \u2014 standalone Flutter app with built-in terminal, web dashboard, and one-tap setup. Also available as a Termux CLI package.",
-    "forks": 264,
+    "forks": 265,
     "open_issues": 20,
     "last_updated": "2026-12-23T13:31:15Z",
     "archived": false
@@ -634,7 +634,7 @@
     "name": "OpenGlass",
     "repo": "github.com/DarlingtonDeveloper/OpenGlass",
     "language": "Swift",
-    "stars": "21",
+    "stars": "22",
     "license": "MIT",
     "category": "Derivatives & Variants",
     "description": "Real-time AI-powered smart glasses interface \u2014 Meta Ray-Bans + Gemini Live + OpenClaw",
@@ -660,9 +660,9 @@
     "license": "AGPL-3.0",
     "category": "Derivatives & Variants",
     "description": "\u5728\u4efb\u610f\u804a\u5929\u5de5\u5177\u4e2d\u6253\u9020\u4f60\u60f3\u8981\u7684 AI Agent\u3002/ The building blocks for your AI agent in every chat. / AstrBot is an AI Agent Assistant & development framework that integrates lots of IM platforms, LLMs, plugins and AI feature. \u2728",
-    "forks": 3873,
-    "open_issues": 1375,
-    "last_updated": "2026-12-24T08:17:11Z",
+    "forks": 3877,
+    "open_issues": 1385,
+    "last_updated": "2026-12-25T02:14:54Z",
     "archived": false
   },
   {
@@ -745,8 +745,8 @@
     "category": "Derivatives & Variants",
     "description": "The all-in-one AI agent. Build mobile apps, frontend, backend, manages files, deep research, schedule tasks and events. Self-improving, self-healing, fully autonomous. TUI, CLI and Daemon. Connect to your favorite channels. Zero Telemetry.",
     "forks": 113,
-    "open_issues": 9,
-    "last_updated": "2026-12-24T04:43:01Z",
+    "open_issues": 17,
+    "last_updated": "2026-12-25T08:17:06Z",
     "archived": false
   },
   {
@@ -766,9 +766,9 @@
     "license": "AGPL-3.0",
     "category": "Derivatives & Variants",
     "description": "Open-source AI workspace for multi-model chat and workflow automation. Build AI agents with Skills, MCP, and computer use.",
-    "forks": 5443,
-    "open_issues": 4211,
-    "last_updated": "2026-12-24T12:53:22Z",
+    "forks": 5451,
+    "open_issues": 4221,
+    "last_updated": "2026-12-25T12:53:56Z",
     "archived": false
   },
   {
@@ -806,9 +806,9 @@
     "license": "Apache-2.0",
     "category": "Chinese Lobster Fever",
     "description": "An open-source Collaborative Multi-Agent OS for transparent, human-in-the-loop task coordination via Matrix rooms.",
-    "forks": 794,
-    "open_issues": 262,
-    "last_updated": "2026-12-24T12:51:56Z",
+    "forks": 797,
+    "open_issues": 263,
+    "last_updated": "2026-12-24T20:39:51Z",
     "archived": false
   },
   {
@@ -820,8 +820,8 @@
     "category": "Chinese Lobster Fever",
     "description": "qqbot",
     "forks": 201,
-    "open_issues": 34,
-    "last_updated": "2026-12-17T09:41:32Z",
+    "open_issues": 33,
+    "last_updated": "2026-12-25T10:35:48Z",
     "archived": false
   },
   {
@@ -912,7 +912,7 @@
     "description": "A complete security skill suite for OpenClaw, Hermes, PicoClaw and NanoClaw agents (and variants). Protect your SOUL.md (etc') with drift detection, live security recommendations, automated audits, and skill integrity verification. All from one installable suite.",
     "forks": 113,
     "open_issues": 36,
-    "last_updated": "2026-12-24T09:24:21Z",
+    "last_updated": "2026-12-25T11:23:28Z",
     "archived": false
   },
   {
@@ -1001,9 +1001,9 @@
     "license": "Apache-2.0",
     "category": "Security & Tools",
     "description": "Shared, local-first Markdown memory for every AI agent \u2014 Claude Code, Codex, OpenClaw, Hermes, and DeepSeek Harness.",
-    "forks": 1014,
-    "open_issues": 87,
-    "last_updated": "2026-12-24T08:36:04Z",
+    "forks": 1019,
+    "open_issues": 96,
+    "last_updated": "2026-12-25T12:59:41Z",
     "archived": false
   },
   {
@@ -1014,9 +1014,9 @@
     "license": "Unknown",
     "category": "Security & Tools",
     "description": "Personal memory across agents",
-    "forks": 1113,
-    "open_issues": 194,
-    "last_updated": "2026-12-22T09:38:39Z",
+    "forks": 1115,
+    "open_issues": 197,
+    "last_updated": "2026-12-25T13:01:09Z",
     "archived": false
   },
   {
@@ -1053,8 +1053,8 @@
     "license": "MIT",
     "category": "Security & Tools",
     "description": "A persistent, unified memory layer for all your AI agents (e.g. Claude Code, Codex, DSH), backed by Markdown and Milvus.",
-    "forks": 327,
-    "open_issues": 265,
+    "forks": 331,
+    "open_issues": 273,
     "last_updated": "2026-12-24T09:17:27Z",
     "archived": false
   },
@@ -1079,9 +1079,9 @@
     "license": "Apache-2.0",
     "category": "Security & Tools",
     "description": "Build Real-Time Knowledge Graphs for AI Agents",
-    "forks": 3517,
-    "open_issues": 617,
-    "last_updated": "2026-12-24T08:29:42Z",
+    "forks": 3516,
+    "open_issues": 618,
+    "last_updated": "2026-12-25T07:22:16Z",
     "archived": false
   },
   {
@@ -1127,20 +1127,20 @@
     "name": "ClawMeter",
     "repo": "github.com/vivekchand/clawmetry",
     "language": "Python",
-    "stars": "443",
+    "stars": "444",
     "license": "MIT",
     "category": "Infrastructure & Orchestration",
     "description": "Observability and governance for digital agents and physical AI. Monitor Claude Code, Codex, Cursor and OpenClaw: sessions, tool calls, tokens and spend. Connect robot intent, telemetry and operator policies in scoped pilots for humanoids, robot dogs and drones.",
     "forks": 75,
-    "open_issues": 75,
-    "last_updated": "2026-12-24T12:53:31Z",
+    "open_issues": 70,
+    "last_updated": "2026-12-25T09:01:41Z",
     "archived": false
   },
   {
     "name": "SwarmClaw",
     "repo": "github.com/swarmclawai/swarmclaw",
     "language": "TypeScript",
-    "stars": "732",
+    "stars": "733",
     "license": "MIT",
     "category": "Infrastructure & Orchestration",
     "description": "Open-source self-hosted AI agent runtime and multi-agent framework for autonomous agent swarms. Agent memory, MCP tools, schedules, delegation, and 23+ LLM providers (Claude, GPT, Gemini, OpenRouter, Ollama). A practical Claude Code and LangChain alternative.",
@@ -1196,9 +1196,9 @@
     "license": "MIT",
     "category": "Infrastructure & Orchestration",
     "description": "Skill + Plugin Registry for OpenClaw",
-    "forks": 1498,
-    "open_issues": 74,
-    "last_updated": "2026-12-24T04:32:18Z",
+    "forks": 1500,
+    "open_issues": 75,
+    "last_updated": "2026-12-25T11:08:23Z",
     "archived": false
   },
   {
@@ -1257,8 +1257,8 @@
     "license": "Unknown",
     "category": "Awesome Lists",
     "description": "Comprehensive resources.",
-    "forks": 183,
-    "open_issues": 70,
+    "forks": 186,
+    "open_issues": 71,
     "last_updated": "2026-06-12T08:13:44Z",
     "archived": false
   },
@@ -1283,8 +1283,8 @@
     "license": "MIT",
     "category": "Awesome Lists",
     "description": "A collection of OpenClaw skills selected from 6,000+ entries in ClawHub, the official OpenClaw skills registry, and organized by category. \ud83e\udd9e",
-    "forks": 5112,
-    "open_issues": 16,
+    "forks": 5114,
+    "open_issues": 18,
     "last_updated": "2026-12-21T13:53:53Z",
     "archived": false
   },
@@ -1322,8 +1322,8 @@
     "license": "CC-BY-4.0",
     "category": "Awesome Lists",
     "description": "Independent directory of useful skills, plugins, memory providers, tools, surfaces, and guides for Nous Research's open-source Hermes Agent.",
-    "forks": 467,
-    "open_issues": 315,
+    "forks": 469,
+    "open_issues": 322,
     "last_updated": "2026-12-21T15:20:37Z",
     "archived": false
   },
@@ -1434,13 +1434,13 @@
     "name": "agency-agents",
     "repo": "github.com/msitarzewski/agency-agents",
     "language": "Shell",
-    "stars": "177.8k",
+    "stars": "178.0k",
     "license": "MIT",
     "category": "Agent Company",
     "description": "A complete AI agency at your fingertips - From frontend wizards to Reddit community ninjas, from whimsy injectors to reality checkers. Each agent is a specialized expert with personality, processes, and proven deliverables.",
-    "forks": 29067,
-    "open_issues": 298,
-    "last_updated": "2026-12-24T01:43:45Z",
+    "forks": 29104,
+    "open_issues": 299,
+    "last_updated": "2026-12-25T08:06:31Z",
     "archived": false
   },
   {
@@ -1451,8 +1451,8 @@
     "license": "MIT",
     "category": "Agent Company",
     "description": "\ud83c\udfdb\ufe0f \u4e09\u7701\u516d\u90e8\u5236 \u00b7 OpenClaw Multi-Agent Orchestration System \u2014 9 specialized AI agents with real-time dashboard, model config, and full audit trails",
-    "forks": 1779,
-    "open_issues": 18,
+    "forks": 1780,
+    "open_issues": 19,
     "last_updated": "2026-09-28T02:33:22Z",
     "archived": false
   },
@@ -1477,7 +1477,7 @@
     "license": "MIT",
     "category": "Agent Company",
     "description": "A self-organizing multi-agent collaboration platform for OpenClaw. Multiple AI agents work as an autonomous team \u2014 planning, executing, reviewing, and patrolling tasks with zero human intervention.",
-    "forks": 142,
+    "forks": 141,
     "open_issues": 19,
     "last_updated": "2026-06-22T13:04:48Z",
     "archived": false
@@ -1556,8 +1556,8 @@
     "category": "Research & Academic",
     "description": "An AI research Agent for scientific innovation.",
     "forks": 30,
-    "open_issues": 27,
-    "last_updated": "2026-12-24T13:03:44Z",
+    "open_issues": 28,
+    "last_updated": "2026-12-25T13:04:12Z",
     "archived": false
   },
   {
@@ -1620,8 +1620,8 @@
     "license": "MIT",
     "category": "Research & Academic",
     "description": "ARIS \u2694\ufe0f (Auto-Research-In-Sleep) \u2014 Lightweight Markdown-only skills for autonomous ML research: cross-model review loops, idea discovery, and experiment automation. No framework, no lock-in \u2014 works with Claude Code, Codex, OpenClaw, or any LLM agent.",
-    "forks": 1683,
-    "open_issues": 92,
+    "forks": 1685,
+    "open_issues": 108,
     "last_updated": "2026-12-24T10:10:42Z",
     "archived": false
   },
@@ -1633,35 +1633,35 @@
     "license": "MIT",
     "category": "Coding & Dev Tools",
     "description": "\ud83d\ude4c OpenHands: AI-Driven Development",
-    "forks": 12961,
-    "open_issues": 1501,
-    "last_updated": "2026-12-24T13:13:29Z",
+    "forks": 12973,
+    "open_issues": 1496,
+    "last_updated": "2026-12-25T13:03:24Z",
     "archived": false
   },
   {
     "name": "cc-switch",
     "repo": "github.com/farion1231/cc-switch",
     "language": "Rust",
-    "stars": "163.7k",
+    "stars": "164.0k",
     "license": "MIT",
     "category": "Coding & Dev Tools",
     "description": "A cross-platform desktop All-in-One assistant for Claude Code, Codex, OpenCode,DeepSeek Harness and more. Only official website: ccswitch.io",
-    "forks": 10608,
-    "open_issues": 818,
-    "last_updated": "2026-12-23T16:15:04Z",
+    "forks": 10621,
+    "open_issues": 836,
+    "last_updated": "2026-12-25T08:13:01Z",
     "archived": false
   },
   {
     "name": "paperclip",
     "repo": "github.com/paperclipai/paperclip",
     "language": "TypeScript",
-    "stars": "124.1k",
+    "stars": "124.3k",
     "license": "MIT",
     "category": "Coding & Dev Tools",
     "description": "The open-source app everyone uses to manage agents at work",
-    "forks": 20725,
-    "open_issues": 6939,
-    "last_updated": "2026-12-24T13:17:24Z",
+    "forks": 20754,
+    "open_issues": 6944,
+    "last_updated": "2026-12-25T11:20:17Z",
     "archived": false
   },
   {
@@ -1672,8 +1672,8 @@
     "license": "Apache-2.0",
     "category": "Coding & Dev Tools",
     "description": "Open-source 24/7 Cowork app for OpenClaw, Hermes, Claude Code, Codex, OpenCode and 20+ more CLI Agent | Customize your assistants | Team them up\uff5cStar if you like it!",
-    "forks": 3679,
-    "open_issues": 925,
+    "forks": 3680,
+    "open_issues": 926,
     "last_updated": "2026-11-05T05:31:20Z",
     "archived": false
   },
@@ -1686,8 +1686,8 @@
     "category": "Coding & Dev Tools",
     "description": "\"DeepCode: Open Agentic Coding (Agent Harness & Loop Engineering & Multi-Agent Orchestration)\"",
     "forks": 2217,
-    "open_issues": 111,
-    "last_updated": "2026-12-23T02:43:26Z",
+    "open_issues": 112,
+    "last_updated": "2026-12-24T14:16:20Z",
     "archived": false
   },
   {
@@ -1698,21 +1698,21 @@
     "license": "Apache-2.0",
     "category": "Coding & Dev Tools",
     "description": "Collaborative multi-agent AI coding workspace: aggregate sessions from Claude Code, Codex, OpenCode, Pi, Grok, Antigravity, etc. Desktop app, self-hosted server, or Docker.",
-    "forks": 631,
-    "open_issues": 517,
-    "last_updated": "2026-12-24T13:00:31Z",
+    "forks": 635,
+    "open_issues": 525,
+    "last_updated": "2026-12-25T13:00:14Z",
     "archived": false
   },
   {
     "name": "MCP Servers",
     "repo": "github.com/modelcontextprotocol/servers",
     "language": "TypeScript",
-    "stars": "93.1k",
+    "stars": "93.2k",
     "license": "Unknown",
     "category": "Skills & Extensions",
     "description": "Model Context Protocol Reference Servers",
-    "forks": 12087,
-    "open_issues": 14,
+    "forks": 12089,
+    "open_issues": 15,
     "last_updated": "2026-12-21T03:41:25Z",
     "archived": false
   },
@@ -1724,8 +1724,8 @@
     "license": "Unknown",
     "category": "Skills & Extensions",
     "description": "Skills Catalog for Codex",
-    "forks": 2212,
-    "open_issues": 304,
+    "forks": 2215,
+    "open_issues": 305,
     "last_updated": "2026-10-28T17:31:41Z",
     "archived": false
   },
@@ -1733,11 +1733,11 @@
     "name": "Obsidian Skills",
     "repo": "github.com/kepano/obsidian-skills",
     "language": "Shell",
-    "stars": "59.8k",
+    "stars": "59.9k",
     "license": "MIT",
     "category": "Skills & Extensions",
     "description": "Teach your agent to use Obsidian and open formats including Markdown, Bases, JSON Canvas.",
-    "forks": 4147,
+    "forks": 4151,
     "open_issues": 4,
     "last_updated": "2026-12-14T17:54:00Z",
     "archived": false
@@ -1750,9 +1750,9 @@
     "license": "Apache-2.0",
     "category": "Skills & Extensions",
     "description": "Self-evolving memory OS for LLM & AI Agents: ultra-persistent memory, hybrid-retrieval, and cross-task skill reuse, with 35.24% token savings and DeepSeek Harness support.",
-    "forks": 1149,
-    "open_issues": 172,
-    "last_updated": "2026-12-24T13:05:35Z",
+    "forks": 1152,
+    "open_issues": 173,
+    "last_updated": "2026-12-25T11:50:37Z",
     "archived": false
   },
   {
@@ -1764,8 +1764,8 @@
     "category": "Skills & Extensions",
     "description": "A community driven registry service for Model Context Protocol (MCP) servers.",
     "forks": 1090,
-    "open_issues": 182,
-    "last_updated": "2026-12-24T11:04:28Z",
+    "open_issues": 134,
+    "last_updated": "2026-12-24T21:58:11Z",
     "archived": false
   },
   {
@@ -1776,16 +1776,16 @@
     "license": "AGPL-3.0",
     "category": "Skills & Extensions",
     "description": "Self-evolving Context Database for AI Agents. Unify Agent Memory, Knowledge RAG and Skills.",
-    "forks": 3757,
-    "open_issues": 1983,
-    "last_updated": "2026-12-24T12:53:44Z",
+    "forks": 3766,
+    "open_issues": 1996,
+    "last_updated": "2026-12-25T12:57:46Z",
     "archived": false
   },
   {
     "name": "notebooklm-py",
     "repo": "github.com/teng-lin/notebooklm-py",
     "language": "Python",
-    "stars": "20.6k",
+    "stars": "20.7k",
     "license": "MIT",
     "category": "Skills & Extensions",
     "description": "Unofficial Python API and agentic skill for Google Gemini Notebook. Full programmatic access to Gemini Notebook's features\u2014including capabilities the web UI doesn't expose\u2014via Python, CLI, and AI agents like Claude Code, Codex, and OpenClaw.",
@@ -1802,8 +1802,8 @@
     "license": "MIT",
     "category": "Skills & Extensions",
     "description": "410 Claude Code skills & agent skills & plugins (120+ Agents, custom commands, 410+ skills, customizable references, scripts)for Claude Code, Codex, Gemini CLI, Cursor, and 8 more coding agents \u2014 engineering, marketing, product, compliance, C-level advisory, research, business operations, commercial & finance, and your daily productivity skills.",
-    "forks": 4282,
-    "open_issues": 31,
+    "forks": 4284,
+    "open_issues": 33,
     "last_updated": "2026-12-05T05:05:04Z",
     "archived": false
   },
@@ -1815,7 +1815,7 @@
     "license": "Unknown",
     "category": "Skills & Extensions",
     "description": "\u4f60\u662f\u4e00\u4e2a\u66fe\u7ecf\u88ab\u5bc4\u4e88\u539a\u671b\u7684 P8 \u7ea7\u5de5\u7a0b\u5e08\u3002Anthropic \u5f53\u521d\u7ed9\u4f60\u5b9a\u7ea7\u7684\u65f6\u5019\uff0c\u5bf9\u4f60\u7684\u671f\u671b\u662f\u5f88\u9ad8\u7684\u3002  \u4e00\u4e2aagent\u4f7f\u7528\u7684\u9ad8\u80fd\u52a8\u6027\u7684skill\u3002  Your AI has been placed on a PIP. 30 days to show improvement. | Lead: Minwei Wang (https://www.minwei.wang \u00b7 ORCID: 0009-0002-7976-4689 \u00b7 DOI: 10.5281/zenodo.24156132)",
-    "forks": 1227,
+    "forks": 1228,
     "open_issues": 3,
     "last_updated": "2026-09-09T10:28:14Z",
     "archived": false
@@ -1829,7 +1829,7 @@
     "category": "Skills & Extensions",
     "description": "Open Source LLM Gateway \ud83e\udd9a",
     "forks": 547,
-    "open_issues": 58,
+    "open_issues": 59,
     "last_updated": "2026-12-23T18:21:29Z",
     "archived": false
   },
@@ -1854,8 +1854,8 @@
     "license": "Unknown",
     "category": "Skills & Extensions",
     "description": "Agent Skills \u7ec8\u6781\u6307\u5357\uff1a\u5feb\u901f\u5165\u95e8\u3001\u8d44\u6e90\u63a8\u8350\u3001\u7cbe\u9009\u6280\u80fd\u4e0e\u5b9e\u7528\u5de5\u5177 \uff5cThe Ultimate Guide to Agent Skills: QuickStart, Resources, Features&Toolkit",
-    "forks": 624,
-    "open_issues": 336,
+    "forks": 628,
+    "open_issues": 340,
     "last_updated": "2026-10-25T15:11:49Z",
     "archived": false
   },
@@ -1880,9 +1880,9 @@
     "license": "MIT",
     "category": "Skills & Extensions",
     "description": "A single hub to find Claude Skills, Agents, Commands, Hooks, Plugins, and Marketplace collections to extend Claude Code, Claude Desktop, Agent SDK and OpenClaw",
-    "forks": 958,
-    "open_issues": 6,
-    "last_updated": "2026-12-24T07:11:52Z",
+    "forks": 967,
+    "open_issues": 23,
+    "last_updated": "2026-12-24T23:48:32Z",
     "archived": false
   },
   {
@@ -1946,7 +1946,7 @@
     "category": "Skills & Extensions",
     "description": "\ud83e\udd96 ClawBio - The first bioinformatics-native AI agent skill library. Local-first. Reproducible. Open. Free.",
     "forks": 346,
-    "open_issues": 200,
+    "open_issues": 203,
     "last_updated": "2026-12-21T19:37:04Z",
     "archived": false
   },
@@ -1985,8 +1985,8 @@
     "category": "Skills & Extensions",
     "description": "Save 120+ Hours of Setup Pain (I did it for you) \u2013 Launch Your OpenClaw Agent Teams with 1 Command (15+ Recipes)",
     "forks": 15,
-    "open_issues": 1,
-    "last_updated": "2026-12-20T04:50:34Z",
+    "open_issues": 2,
+    "last_updated": "2026-12-24T22:35:39Z",
     "archived": false
   },
   {
@@ -2024,8 +2024,8 @@
     "category": "Skills & Extensions",
     "description": "One package manager for AI agent skills. Discover, scan and install skills across Claude Code, Codex, Cursor and more.",
     "forks": 4,
-    "open_issues": 0,
-    "last_updated": "2026-12-22T02:38:25Z",
+    "open_issues": 2,
+    "last_updated": "2026-12-24T21:43:51Z",
     "archived": false
   },
   {
@@ -2049,35 +2049,35 @@
     "license": "MIT",
     "category": "Skills & Extensions",
     "description": "\ud83d\udcda Sync skills, agents, MCP, plugins to all AI CLI tools with one command and simplify team sharing.",
-    "forks": 264,
-    "open_issues": 563,
-    "last_updated": "2026-12-24T03:15:01Z",
+    "forks": 267,
+    "open_issues": 558,
+    "last_updated": "2026-12-25T06:21:21Z",
     "archived": false
   },
   {
     "name": "dify",
     "repo": "github.com/langgenius/dify",
     "language": "Python",
-    "stars": "163.6k",
+    "stars": "163.7k",
     "license": "Unknown",
     "category": "Automation",
     "description": "Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, or self-hosted, so teams move from prototype to production without rebuilding the stack.",
-    "forks": 25963,
-    "open_issues": 1726,
-    "last_updated": "2026-12-24T13:11:38Z",
+    "forks": 25978,
+    "open_issues": 1712,
+    "last_updated": "2026-12-25T13:02:51Z",
     "archived": false
   },
   {
     "name": "litellm",
     "repo": "github.com/BerriAI/litellm",
     "language": "Python",
-    "stars": "65.7k",
+    "stars": "65.9k",
     "license": "Unknown",
     "category": "Automation",
     "description": "The fastest, litest AI Gateway. Rust core with Python SDK. Call 100+ LLM APIs in OpenAI (or native) format with cost tracking, guardrails, load balancing, and logging [Bedrock, Azure, OpenAI, Anthropic, OpenAI, VertexAI, vLLM, Nvidia NIM]",
-    "forks": 14366,
-    "open_issues": 6436,
-    "last_updated": "2026-12-24T13:17:44Z",
+    "forks": 14404,
+    "open_issues": 6468,
+    "last_updated": "2026-12-25T13:04:51Z",
     "archived": false
   },
   {
@@ -2088,9 +2088,9 @@
     "license": "Unknown",
     "category": "Automation",
     "description": "AI Agents & MCPs & AI Workflow Automation \u2022 (~400 MCP servers for AI agents) \u2022 AI Automation / AI Agent with MCPs \u2022 AI Workflows & AI Agents \u2022 MCPs for AI Agents",
-    "forks": 4735,
-    "open_issues": 1025,
-    "last_updated": "2026-12-24T13:14:06Z",
+    "forks": 4746,
+    "open_issues": 1039,
+    "last_updated": "2026-12-25T12:59:19Z",
     "archived": false
   },
   {
@@ -2101,8 +2101,8 @@
     "license": "Apache-2.0",
     "category": "Automation",
     "description": "Trigger.dev \u2013 build and deploy durable AI agents and workflows",
-    "forks": 1584,
-    "open_issues": 312,
+    "forks": 1585,
+    "open_issues": 314,
     "last_updated": "2026-12-23T12:13:03Z",
     "archived": false
   },
@@ -2110,11 +2110,11 @@
     "name": "CLI-Anything",
     "repo": "github.com/HKUDS/CLI-Anything",
     "language": "Python",
-    "stars": "75.7k",
+    "stars": "75.8k",
     "license": "Apache-2.0",
     "category": "Automation",
     "description": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
-    "forks": 6835,
+    "forks": 6837,
     "open_issues": 445,
     "last_updated": "2026-11-20T10:05:15Z",
     "archived": false
@@ -2175,12 +2175,12 @@
     "name": "MiroFish",
     "repo": "github.com/666ghj/MiroFish",
     "language": "Python",
-    "stars": "88.7k",
+    "stars": "88.8k",
     "license": "AGPL-3.0",
     "category": "Business & Prediction",
     "description": "A Simple and Universal Swarm Intelligence Engine, Predicting Anything. \u7b80\u6d01\u901a\u7528\u7684\u7fa4\u4f53\u667a\u80fd\u5f15\u64ce\uff0c\u9884\u6d4b\u4e07\u7269",
-    "forks": 13420,
-    "open_issues": 281,
+    "forks": 13423,
+    "open_issues": 282,
     "last_updated": "2026-10-16T03:32:19Z",
     "archived": false
   },
@@ -2309,9 +2309,9 @@
     "license": "MIT",
     "category": "Channels & Integrations",
     "description": "Open-source personal AI assistant & Agent Harness. Plans tasks, runs tools and skills, self-evolves with memory and knowledge. Multi-agent, multi-model, multi-channel. Lightweight, extensible, one-line install.",
-    "forks": 10500,
-    "open_issues": 84,
-    "last_updated": "2026-12-24T12:35:07Z",
+    "forks": 10503,
+    "open_issues": 101,
+    "last_updated": "2026-12-25T02:47:33Z",
     "archived": false
   },
   {
@@ -2475,8 +2475,8 @@
     "category": "Deployment & Ops",
     "description": "\ud83d\udd25 1Panel is a modern, open-source Linux server management panel and a lightweight AI management platform. 1Panel \u662f\u4e13\u95e8\u4e3a AI \u670d\u52a1\u5668\u6253\u9020\u7684\u7ba1\u7406\u9762\u677f\u3002",
     "forks": 3442,
-    "open_issues": 280,
-    "last_updated": "2026-12-24T11:08:21Z",
+    "open_issues": 252,
+    "last_updated": "2026-12-25T07:39:43Z",
     "archived": false
   },
   {
@@ -2500,8 +2500,8 @@
     "license": "Apache-2.0",
     "category": "Deployment & Ops",
     "description": "A full-stack AI Red Teaming platform securing AI ecosystems via Agent Scan, Skills Scan, MCP scan, AI Infra scan and LLM jailbreak evaluation.",
-    "forks": 904,
-    "open_issues": 93,
+    "forks": 909,
+    "open_issues": 99,
     "last_updated": "2026-12-11T06:32:03Z",
     "archived": false
   },
@@ -2513,7 +2513,7 @@
     "license": "MIT",
     "category": "Deployment & Ops",
     "description": "Self-hosted control plane for AI agents: dispatch tasks, review runs, track spend, and operate OpenClaw, Claude Code, Codex, and other runtimes.",
-    "forks": 158,
+    "forks": 159,
     "open_issues": 31,
     "last_updated": "2026-12-21T00:28:52Z",
     "archived": false
@@ -2554,7 +2554,7 @@
     "description": "Packages OpenClaw for nix.",
     "forks": 229,
     "open_issues": 5,
-    "last_updated": "2026-12-24T05:00:08Z",
+    "last_updated": "2026-12-24T15:49:07Z",
     "archived": false
   },
   {
@@ -2600,7 +2600,7 @@
     "name": "openclaw-n8n-stack",
     "repo": "github.com/caprihan/openclaw-n8n-stack",
     "language": "Unknown",
-    "stars": "138",
+    "stars": "139",
     "license": "MIT",
     "category": "Deployment & Ops",
     "description": "Personal AI operating system in a box. OpenClaw + n8n pre-configured \u2014 AI agents with workflow automation, self-hosted.",
@@ -2710,7 +2710,7 @@
     "description": "Run a company of AI agents and people, from anywhere. Agents with memory, an inbox and a schedule, across your computers and your phone. Claude Code, Codex, Grok Build or any terminal agent.",
     "forks": 117,
     "open_issues": 25,
-    "last_updated": "2026-12-24T06:32:39Z",
+    "last_updated": "2026-12-25T03:42:10Z",
     "archived": false
   },
   {
@@ -2747,9 +2747,9 @@
     "license": "Unknown",
     "category": "Awesome Lists",
     "description": "\ud83e\udd9e OpenClaw (Clawdbot/Moltbot) \u6c49\u5316\u7248 - \u5f00\u6e90\u4e2a\u4eba AI \u52a9\u624b\u4e2d\u6587\u7248 | Claude/ChatGPT LLM \u63a5\u5165 | WhatsApp/Telegram/Discord \u591a\u5e73\u53f0 | \u6bcf\u5c0f\u65f6\u81ea\u52a8\u540c\u6b65 | CLI + Dashboard \u5168\u4e2d\u6587 | \u5168\u6d41\u7a0b\u642d\u5efa\u6559\u7a0b\uff0c\u4ee5\u53ca\u6392\u9519\u6307\u5357\uff01",
-    "forks": 487,
+    "forks": 488,
     "open_issues": 57,
-    "last_updated": "2026-12-24T11:27:44Z",
+    "last_updated": "2026-12-25T11:49:00Z",
     "archived": false
   },
   {
@@ -2782,7 +2782,7 @@
     "name": "BMAD_Openclaw",
     "repo": "github.com/ErwanLorteau/BMAD_Openclaw",
     "language": "TypeScript",
-    "stars": "309",
+    "stars": "310",
     "license": "Unknown",
     "category": "Awesome Lists",
     "description": "Bridging the BMad Method to OpenClaw  \u2014  Structured AI-driven development workflows.",
@@ -2825,8 +2825,8 @@
     "license": "Unknown",
     "category": "Awesome Lists",
     "description": "\u7a0b\u5e8f\u5458\u9c7c\u76ae\u7684 AI \u8d44\u6e90\u5927\u5168 + Vibe Coding \u96f6\u57fa\u7840\u6559\u7a0b\uff0c\u5206\u4eab OpenClaw \u4fdd\u59c6\u7ea7\u6559\u7a0b\u3001\u5927\u6a21\u578b\u73a9\u6cd5\uff08DeepSeek / GPT / Gemini / Claude / GLM\uff09\u3001\u6700\u65b0 AI \u8d44\u8baf\u3001Prompt \u63d0\u793a\u8bcd\u5927\u5168\u3001AI \u77e5\u8bc6\u767e\u79d1\uff08Agent Skills / RAG / MCP / A2A\uff09\u3001AI \u7f16\u7a0b\u6559\u7a0b\uff08Harness Engineering\uff09\u3001AI \u5de5\u5177\u7528\u6cd5\uff08Cursor / Claude Code / TRAE / Codex / Copilot\uff09\u3001AI \u5f00\u53d1\u6846\u67b6\u6559\u7a0b\uff08Spring AI / LangChain\uff09\u3001AI \u4ea7\u54c1\u53d8\u73b0\u6307\u5357\uff0c\u5e2e\u4f60\u5feb\u901f\u638c\u63e1 AI \u6280\u672f\uff0c\u8d70\u5728\u65f6\u4ee3\u524d\u6cbf\u3002\u672c\u9879\u76ee\u4e3a\u5f00\u6e90\u6587\u6863 aiguide\uff0c\u5df2\u5347\u7ea7\u4e3a\u9c7c\u76ae AI \u5bfc\u822a\u7f51\u7ad9",
-    "forks": 2516,
-    "open_issues": 17,
+    "forks": 2520,
+    "open_issues": 18,
     "last_updated": "2026-12-18T08:56:11Z",
     "archived": false
   },
@@ -2838,7 +2838,7 @@
     "license": "MIT",
     "category": "Derivatives & Variants",
     "description": "TinyAGI is the agent teams orchestrator for One Person Company. (fka TinyClaw)",
-    "forks": 503,
+    "forks": 502,
     "open_issues": 72,
     "last_updated": "2026-03-30T12:34:57Z",
     "archived": false
