@@ -1,6 +1,6 @@
 # 🔒 CLAW ECOSYSTEM — SECURITY DASHBOARD
 
-**Auto-generated:** December 30, 2026
+**Auto-generated:** December 31, 2026
 **Dataset:** 228 projects tracked
 
 ---
@@ -32,7 +32,7 @@
 | ClawHatch | The open source security engine for AI agent and supply-chain trust.  |
 | SuperMemory | OpenClaw Supermemory lets to have long-term memory and recall for your openclaw agent. |
 | EverMemOS | Shared, local-first Markdown memory for every AI agent — Claude Code, Codex, OpenClaw, Hermes, and DeepSeek Harness. |
-| MemU | Personal memory across agents |
+| MemU | Open-source personal memory for AI agents. One long-term memory shared by Claude Code, Codex, Cursor, OpenClaw and more. |
 | Engram | Unified multi-agent memory for OpenClaw. Local-first, Convex-synced, agent-native. |
 | Nocturne Memory | A lightweight, rollbackable, and visual Long-Term Memory Server for MCP Agents. Say goodbye to Vector RAG and amnesia. Empower your AI with persistent, graph-like structured memory across any model, session, or tool. Drop-in replacement for OpenClaw. |
 | MemSearch | A persistent, unified memory layer for all your AI agents (e.g. Claude Code, Codex, DSH), backed by Markdown and Milvus. |
