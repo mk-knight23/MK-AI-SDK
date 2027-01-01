@@ -1,6 +1,6 @@
 # 🔒 CLAW ECOSYSTEM — SECURITY DASHBOARD
 
-**Auto-generated:** December 31, 2026
+**Auto-generated:** January 01, 2027
 **Dataset:** 228 projects tracked
 
 ---
@@ -28,7 +28,7 @@
 | ClawBands | ClawBands is a security middleware for OpenClaw AI agents. |
 | ClawGuard | Security middleware for OpenClaw skills - permission manifests, sandboxing, and audit logging |
 | ClawHunter | MDM-ready scripts for detecting and monitoring OpenClaw (clawdbot, moltbot) on managed devices. Detect, audit and secure shadow AI agents across macOS, Linux and Windows endpoints. |
-| Aquaman | Credential broker for AI agents. API keys stay in the vault you already use (Keychain, 1Password, Bitwarden, HashiCorp Vault) and are injected when a command or request needs them. Works with Claude Code, Codex, OpenClaw, Hermes, Docker Sandboxes and OpenShell. No account, runs locally. |
+| Aquaman | The open source, local credential broker for your AI agents: Claude Code, Codex, Copilot CLI, Grok Build, Antigravity, OpenClaw, Hermes and your own apps. Runs on your machine and uses the vault you already have. |
 | ClawHatch | The open source security engine for AI agent and supply-chain trust.  |
 | SuperMemory | OpenClaw Supermemory lets to have long-term memory and recall for your openclaw agent. |
 | EverMemOS | Shared, local-first Markdown memory for every AI agent — Claude Code, Codex, OpenClaw, Hermes, and DeepSeek Harness. |
